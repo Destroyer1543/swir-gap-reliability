@@ -49,7 +49,7 @@ docs/               Python environment record (environment.txt, pip_freeze.txt)
 
 ## Weights and baseline predictions
 
-Weights are too large for git and are attached to the [GitHub release](../../releases/tag/v1.0):
+Weights are too large for git and are attached to the [GitHub release](https://github.com/Destroyer1543/swir-gap-reliability/releases/tag/v1.0):
 
 | Asset | Contents |
 |---|---|
