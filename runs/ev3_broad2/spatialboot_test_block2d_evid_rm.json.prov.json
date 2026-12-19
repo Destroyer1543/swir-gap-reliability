@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3_broad2/spatialboot_test_block2d_evid_rm.json",
+ "output_sha": "bdbe8701cb44ac1d",
+ "script": "scripts/spatial_boot.py",
+ "script_sha": "37d9648557d2",
+ "argv": [
+  "scripts/spatial_boot.py",
+  "ev3_broad2",
+  "test_block2d",
+  "--comp",
+  "feat,feat_rm,evid,geom,const,feat_tta",
+  "--nboot_strata",
+  "1000"
+ ],
+ "started": "2026-10-24 02:29:40",
+ "finished": "2026-10-24 02:40:21",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/group_biome.csv",
+   "sha": "faee3dbd3b9adb9d",
+   "size": 118739,
+   "mtime_ns": 1792471105523196711,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_broad2/dump_test_block2d.npz",
+   "sha": "8926ba19bacaac0c",
+   "size": 2743606144,
+   "mtime_ns": 1792629611145450724,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

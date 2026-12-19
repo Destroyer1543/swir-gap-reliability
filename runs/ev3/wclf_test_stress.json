@@ -1,0 +1,44 @@
+{
+ "run": "ev3",
+ "tag": "test_stress",
+ "args": {
+  "run": "ev3",
+  "tag": "test_stress",
+  "split": "test",
+  "spec": "stress",
+  "reps": 1,
+  "every": 6,
+  "family": null,
+  "width": null,
+  "real_mask": null,
+  "workers": 16,
+  "max_items": 0
+ },
+ "n_entries": 4872471,
+ "n_dump_entries": 29944906,
+ "n_units": 393,
+ "unit": "group",
+ "mae": {
+  "wclf": 0.009103107671312661,
+  "reconstructor": 0.008207370168830046,
+  "local": 0.008652339841137485,
+  "ridge": 0.009871817052557364
+ },
+ "paired": {
+  "wclf_minus_reconstructor": {
+   "est": 0.0008957375024826152,
+   "lo": 0.00034797018481291656,
+   "hi": 0.0014231106757925562
+  },
+  "wclf_minus_local": {
+   "est": 0.00045076783017517635,
+   "lo": 0.00021096975815972048,
+   "hi": 0.0006826554798637729
+  },
+  "wclf_minus_ridge": {
+   "est": -0.0007687093812447036,
+   "lo": -0.0010525094620525719,
+   "hi": -0.0005057486687691413
+  }
+ }
+}

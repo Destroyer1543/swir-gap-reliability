@@ -1,0 +1,20 @@
+{
+ "sensor": "modis_aqua",
+ "split": "test",
+ "spec": "primary",
+ "real_mask": "pseudo",
+ "point": "pmod_aq",
+ "heads": "fh3_aq",
+ "variants": "const,geom,feat,evid,feat_rm,evid_rm,dis,rm,evid_rm_nofeat,tta,feat_tta",
+ "n_chips": 96,
+ "max_diff_pred": 0.0,
+ "max_diff_evid": 0.0,
+ "max_diff_remask": 0.0,
+ "max_diff_tex": 0.0,
+ "max_diff_tta": 0.0,
+ "max_diff_scale": 0.0,
+ "max_abs_change_available": 0.0,
+ "n_hidden": 375159,
+ "n_perturbed": 5103038,
+ "PASS": true
+}

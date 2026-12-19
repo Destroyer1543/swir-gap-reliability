@@ -1,0 +1,82 @@
+{
+ "output": "runs/ev3/downstream2_geo_primary.json",
+ "output_sha": "53ad2c67705f5058",
+ "script": "scripts/downstream2.py",
+ "script_sha": "28737ca09f88",
+ "argv": [
+  "scripts/downstream2.py",
+  "ev3",
+  "geo_primary",
+  "cal_primary",
+  "--split",
+  "geo"
+ ],
+ "started": "2026-10-24 00:03:37",
+ "finished": "2026-10-24 00:05:49",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/cache_geo_p_S.npy",
+   "sha": "e1501d55c32a99bc",
+   "size": 260178048,
+   "mtime_ns": 1791638102285627812,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_geo_p_V.npy",
+   "sha": "83e7454dae8fb0b2",
+   "size": 260178048,
+   "mtime_ns": 1791638102035623366,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_geo_p_X.npy",
+   "sha": null,
+   "size": 9366405248,
+   "mtime_ns": 1791638101266609689,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_geo_p_df.csv",
+   "sha": "93dffe44a5bc381c",
+   "size": 711863,
+   "mtime_ns": 1791638102469631085,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/chips.csv",
+   "sha": "221e609324b1ab6e",
+   "size": 4502785,
+   "mtime_ns": 1791637911608236662,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3/dump_cal_primary.npz",
+   "sha": "d83265aaf19d7bc0",
+   "size": 1638958414,
+   "mtime_ns": 1792604077490820952,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_geo_primary.npz",
+   "sha": "a78586c2c4e1df12",
+   "size": 1973493802,
+   "mtime_ns": 1792607698199092565,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

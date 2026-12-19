@@ -1,0 +1,14 @@
+{
+ "name": "dev_design",
+ "point": "point_s0",
+ "ens": "",
+ "variants": "const,geom,feat,dis,evid@r2,evid@r3,evid@r4,evid@r5,evid@r6,evid@g4,feat_rm,evid_rm@r4",
+ "iters": 6000,
+ "bs": 32,
+ "lr": 0.001,
+ "rank": 3,
+ "eval_every": 1000,
+ "seed": 0,
+ "workers": 6,
+ "evid_mode": "local"
+}

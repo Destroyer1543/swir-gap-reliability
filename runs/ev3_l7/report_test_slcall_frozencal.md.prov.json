@@ -1,0 +1,54 @@
+{
+ "output": "runs/ev3_l7/report_test_slcall_frozencal.md",
+ "output_sha": "78e4b83925ed494d",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_l7",
+  "--test",
+  "test_slcall",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--out",
+  "report_test_slcall_frozencal"
+ ],
+ "started": "2026-10-24 02:48:40",
+ "finished": "2026-10-24 03:55:56",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "l7"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3_l7/dump_cal_primary.npz",
+   "sha": "ee6046c558b65192",
+   "size": 650455652,
+   "mtime_ns": 1792631925361574937,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_l7/dump_test_slcall.npz",
+   "sha": "75ea1090fa73ad8b",
+   "size": 1677437944,
+   "mtime_ns": 1792661094205489307,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

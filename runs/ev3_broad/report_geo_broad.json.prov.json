@@ -1,0 +1,53 @@
+{
+ "output": "runs/ev3_broad/report_geo_broad.json",
+ "output_sha": "ea49ed57b6f9dff6",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_broad",
+  "--test",
+  "geo_broad",
+  "--cal",
+  "cal_broad",
+  "--main",
+  "evid_rm",
+  "--ref",
+  "feat",
+  "--abstain"
+ ],
+ "started": "2026-10-24 01:03:37",
+ "finished": "2026-10-24 02:33:10",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_broad/dump_cal_broad.npz",
+   "sha": "d256b9ba2be2cc59",
+   "size": 2618501584,
+   "mtime_ns": 1792664543095008930,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_broad/dump_geo_broad.npz",
+   "sha": "d0dd7f09e47fd36f",
+   "size": 1622650192,
+   "mtime_ns": 1792666939389332063,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "gpu": "NVIDIA H100 PCIe",
+ "batch": 16,
+ "n_timed_batches": 30,
+ "ms_per_chip": {
+  "unet": 22.28130340576172,
+  "geom": 3.687190055847168,
+  "local": 56.4706916809082,
+  "remask": 88.75868225097656,
+  "tta": 178.68838500976562,
+  "head_feat": 0.11231999844312668,
+  "head_feat_rm": 0.11327699944376945,
+  "head_evid": 0.11776299774646759,
+  "head_evid_rm": 0.11900199949741364
+ },
+ "peak_mem_mb": {
+  "unet": 983.375,
+  "geom": 75.291015625,
+  "local": 1266.0498046875,
+  "remask": 1037.7529296875,
+  "tta": 1102.6171875,
+  "head_feat": 370.14111328125,
+  "head_feat_rm": 380.61767578125,
+  "head_evid": 398.14111328125,
+  "head_evid_rm": 408.14111328125
+ },
+ "method_ms_per_chip": {
+  "feat": 26.080813460052013,
+  "feat_rm": 114.84045271202922,
+  "evid": 82.55694814026356,
+  "evid_rm": 171.31686939299107,
+  "feat_tta": 182.48789506405592
+ },
+ "method_s_per_output_mpx": {
+  "feat": 1.5918465246613778,
+  "feat_rm": 7.0093049750994405,
+  "evid": 5.038876229264133,
+  "evid_rm": 10.456351891662052,
+  "feat_tta": 11.138177188968257
+ },
+ "overhead_vs_feat": {
+  "feat": 1.0,
+  "feat_rm": 4.403254250022928,
+  "evid": 3.165428419888668,
+  "evid_rm": 6.568693482486547,
+  "feat_tta": 6.997016996558511
+ },
+ "cpu_loader_s_per_chip_median": 0.0003222525119781494,
+ "note": "GPU shared with other users; medians over batches. Loader time includes CPU mask/geometry prep.",
+ "time": "2026-10-22 20:17:30",
+ "gpu_util_at_end": [
+  "0, 0 %, 77741 MiB",
+  "1, 100 %, 72360 MiB"
+ ],
+ "visible_device": "1",
+ "heads": "fh3_main,fh3_rm"
+}

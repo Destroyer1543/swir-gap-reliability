@@ -1,0 +1,38 @@
+{
+ "output": "runs/ev3/effect_geo_primary_evid_rm_vs_feat_tta.json",
+ "output_sha": "7a4ff039ad7110bf",
+ "script": "scripts/effect_size.py",
+ "script_sha": "c0b58ade2f3d",
+ "argv": [
+  "scripts/effect_size.py",
+  "ev3",
+  "geo_primary",
+  "--comp",
+  "feat_tta",
+  "--nboot",
+  "1000"
+ ],
+ "started": "2026-10-24 00:26:17",
+ "finished": "2026-10-24 00:27:12",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_geo_primary.npz",
+   "sha": "a78586c2c4e1df12",
+   "size": 1973493802,
+   "mtime_ns": 1792607698199092565,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+{
+ "max_diff_pred": 0.0,
+ "max_diff_evid": 0.0,
+ "max_diff_remask": 0.0,
+ "max_diff_scale": 0.0,
+ "max_abs_change_available": 0.0,
+ "n_hidden": 135313,
+ "PASS": true
+}

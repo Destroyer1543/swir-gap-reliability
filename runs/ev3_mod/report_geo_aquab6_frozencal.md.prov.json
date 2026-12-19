@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3_mod/report_geo_aquab6_frozencal.md",
+ "output_sha": "abc10f0c96c620b6",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_mod",
+  "--test",
+  "geo_aquab6",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--out",
+  "report_geo_aquab6_frozencal"
+ ],
+ "started": "2026-10-23 21:42:44",
+ "finished": "2026-10-23 22:24:01",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_mod/dump_cal_primary.npz",
+   "sha": "667d5505e0225bb9",
+   "size": 288138674,
+   "mtime_ns": 1792615455968748695,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_mod/dump_geo_aquab6.npz",
+   "sha": "cc9182a48fac5e02",
+   "size": 900765426,
+   "mtime_ns": 1792616451972160938,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

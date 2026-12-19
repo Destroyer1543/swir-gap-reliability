@@ -1,0 +1,92 @@
+{
+ "output": "runs/ev3_raw/rawgbm_test_stress.json",
+ "output_sha": "07591156970e0e32",
+ "script": "scripts/raw_gbm.py",
+ "script_sha": "7beda23bfc7e",
+ "argv": [
+  "scripts/raw_gbm.py",
+  "ev3_raw",
+  "dev_primary",
+  "cal_primary",
+  "test_primary",
+  "test_stress",
+  "test_block2d"
+ ],
+ "started": "2026-10-24 10:29:06",
+ "finished": "2026-10-24 11:20:30",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats.json",
+   "sha": "5b0a2f22f14731f6",
+   "size": 557,
+   "mtime_ns": 1791638032196381279,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_raw/dump_cal_primary.npz",
+   "sha": "40bd3d4b1c23458e",
+   "size": 1156185156,
+   "mtime_ns": 1792690146775391963,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/dump_dev_primary.npz",
+   "sha": "595f8e5e8ce95fda",
+   "size": 312900260,
+   "mtime_ns": 1792771662563399680,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_block2d.npz",
+   "sha": "67789942cdc414ac",
+   "size": 2932482960,
+   "mtime_ns": 1792695343008519813,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_primary.npz",
+   "sha": "cf2c2f8d14d2d988",
+   "size": 1479134084,
+   "mtime_ns": 1792691826686335171,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_stress.npz",
+   "sha": "2115ca54671d68d5",
+   "size": 3718069956,
+   "mtime_ns": 1792693637279055938,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  }
+ ]
+}

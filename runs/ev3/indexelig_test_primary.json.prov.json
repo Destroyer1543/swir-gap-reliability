@@ -1,0 +1,34 @@
+{
+ "output": "runs/ev3/indexelig_test_primary.json",
+ "output_sha": "3718bcf01ec0dbb8",
+ "script": "scripts/index_elig.py",
+ "script_sha": "1bd03df50bf8",
+ "argv": [
+  "scripts/index_elig.py",
+  "ev3",
+  "test_primary"
+ ],
+ "started": "2026-10-24 00:29:56",
+ "finished": "2026-10-24 00:31:13",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "output": "runs/ev3/binnedval_test_primary.json",
+ "output_sha": "ac1e674ec04d7b31",
+ "script": "scripts/binned_validate.py",
+ "script_sha": "89501bd66fbb",
+ "argv": [
+  "scripts/binned_validate.py",
+  "ev3",
+  "test_primary",
+  "--nboot",
+  "200"
+ ],
+ "started": "2026-10-24 00:28:16",
+ "finished": "2026-10-24 00:38:08",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

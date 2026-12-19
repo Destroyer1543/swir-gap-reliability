@@ -1,0 +1,73 @@
+{
+ "output": "runs/ev3_raw/spatialboot_test_block2d_evid_rm.json",
+ "output_sha": "1db03b8a224ba739",
+ "script": "scripts/spatial_boot.py",
+ "script_sha": "37d9648557d2",
+ "argv": [
+  "scripts/spatial_boot.py",
+  "ev3_raw",
+  "test_block2d",
+  "--main",
+  "evid_rm",
+  "--comp",
+  "feat,feat_tta,evid,feat_rm,rm,raw_dis,raw_var,raw_audit,raw_rm,raw_fit",
+  "--nboot_strata",
+  "200",
+  "--raw_spec",
+  "dev_primary"
+ ],
+ "started": "2026-10-23 21:48:05",
+ "finished": "2026-10-23 21:57:02",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats.json",
+   "sha": "5b0a2f22f14731f6",
+   "size": 557,
+   "mtime_ns": 1791638032196381279,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/group_biome.csv",
+   "sha": "faee3dbd3b9adb9d",
+   "size": 118739,
+   "mtime_ns": 1792471105523196711,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_block2d.npz",
+   "sha": "67789942cdc414ac",
+   "size": 2932482960,
+   "mtime_ns": 1792695343008519813,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/raw_spec_dev_primary.json",
+   "sha": "fec4243b98683451",
+   "size": 1980,
+   "mtime_ns": 1792771969472321800,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/fit_raw_spec.py",
+   "producer_sha": "927979a35a30"
+  }
+ ]
+}

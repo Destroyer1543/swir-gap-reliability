@@ -1,0 +1,5713 @@
+{
+ "output": "runs/ev3_mod_b6/deadcheck_geo.json",
+ "output_sha": "6eb370738f12607d",
+ "script": "scripts/modis_deadcheck.py",
+ "script_sha": "b01d37fbb084",
+ "argv": [
+  "scripts/modis_deadcheck.py",
+  "ev3_mod_b6",
+  "--split",
+  "geo",
+  "--cal",
+  "cal_aquapseudo"
+ ],
+ "started": "2026-10-23 22:01:46",
+ "finished": "2026-10-23 22:06:32",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/raw_modis_aux/m1008_05__2020-353.npz",
+   "sha": "100ad0442b5edbd7",
+   "size": 61873,
+   "mtime_ns": 1792589506986218977,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1008_85__2020-081.npz",
+   "sha": "8e4be64ddec452e8",
+   "size": 60120,
+   "mtime_ns": 1792589507012219394,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_36__2019-145.npz",
+   "sha": "8936f0b920ff2be4",
+   "size": 55894,
+   "mtime_ns": 1792589507048219972,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_36__2022-169.npz",
+   "sha": "38a438156d807c58",
+   "size": 62258,
+   "mtime_ns": 1792589507071220341,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_37__2019-145.npz",
+   "sha": "9406dc1ec522bfd3",
+   "size": 66365,
+   "mtime_ns": 1792589506990219041,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_37__2020-177.npz",
+   "sha": "5a9968c472a46bd7",
+   "size": 47106,
+   "mtime_ns": 1792589507818232326,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_38__2019-145.npz",
+   "sha": "810969293d0c79d6",
+   "size": 81312,
+   "mtime_ns": 1792589507054220068,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_38__2020-177.npz",
+   "sha": "7a7a855442c84c08",
+   "size": 52777,
+   "mtime_ns": 1792589507802232069,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_47__2019-145.npz",
+   "sha": "2d9e9ca634a531ee",
+   "size": 68272,
+   "mtime_ns": 1792589507065220244,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_47__2021-129.npz",
+   "sha": "bd07aaeb5db24fca",
+   "size": 75853,
+   "mtime_ns": 1792589508102236883,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_47__2021-225.npz",
+   "sha": "0c85c02d138e8002",
+   "size": 67280,
+   "mtime_ns": 1792589508626245290,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_47__2022-169.npz",
+   "sha": "127a1d210edd1a78",
+   "size": 67451,
+   "mtime_ns": 1792589507119221111,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_48__2019-145.npz",
+   "sha": "e4961a0bbc0e8c4f",
+   "size": 83086,
+   "mtime_ns": 1792589507040219843,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_48__2020-177.npz",
+   "sha": "60cda4e89b67c91c",
+   "size": 78711,
+   "mtime_ns": 1792589507839232663,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1010_48__2021-225.npz",
+   "sha": "3ff9871310ad5f48",
+   "size": 74918,
+   "mtime_ns": 1792589508601244889,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1108_32__2019-049.npz",
+   "sha": "69fd1cc1088b6945",
+   "size": 59606,
+   "mtime_ns": 1792589521146446173,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1108_43__2019-049.npz",
+   "sha": "5fa9da5d52cda37c",
+   "size": 79056,
+   "mtime_ns": 1792589521056444729,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1108_47__2019-049.npz",
+   "sha": "df351d341136948c",
+   "size": 49261,
+   "mtime_ns": 1792589521062444825,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1108_53__2019-049.npz",
+   "sha": "e451158dfba8195c",
+   "size": 74084,
+   "mtime_ns": 1792589521146446173,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1108_58__2019-049.npz",
+   "sha": "3662d9ac9d4c1806",
+   "size": 59072,
+   "mtime_ns": 1792589521059444777,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1109_71__2021-225.npz",
+   "sha": "4cb6172f2a3e8641",
+   "size": 54276,
+   "mtime_ns": 1792589521522452206,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1109_76__2022-169.npz",
+   "sha": "4d95d1138a403bee",
+   "size": 64640,
+   "mtime_ns": 1792589521507451966,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1109_83__2022-169.npz",
+   "sha": "0a2856ee89820335",
+   "size": 51000,
+   "mtime_ns": 1792589521510452014,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_00__2021-225.npz",
+   "sha": "054b16153490f2c0",
+   "size": 45041,
+   "mtime_ns": 1792589522014460100,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_03__2021-225.npz",
+   "sha": "ff8fc00bbf226556",
+   "size": 59301,
+   "mtime_ns": 1792589522019460181,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_05__2021-225.npz",
+   "sha": "ca09c608f07d7379",
+   "size": 54314,
+   "mtime_ns": 1792589522013460084,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_22__2021-129.npz",
+   "sha": "c05af9634ae881bb",
+   "size": 61283,
+   "mtime_ns": 1792589523884490105,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_23__2021-225.npz",
+   "sha": "36e28e4d26a24dcf",
+   "size": 69211,
+   "mtime_ns": 1792589521994459780,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_23__2022-169.npz",
+   "sha": "02db0ade50d6b85f",
+   "size": 66791,
+   "mtime_ns": 1792589523843489447,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_24__2022-169.npz",
+   "sha": "a35945e11816c63e",
+   "size": 61769,
+   "mtime_ns": 1792589523847489511,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_26__2022-169.npz",
+   "sha": "58cd3cf04ee34d37",
+   "size": 46448,
+   "mtime_ns": 1792589523785488516,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_34__2021-129.npz",
+   "sha": "a9123bd611eba8ee",
+   "size": 56320,
+   "mtime_ns": 1792589523840489399,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_34__2022-169.npz",
+   "sha": "1aef9fd9bf443a00",
+   "size": 72065,
+   "mtime_ns": 1792589523854489624,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_35__2021-129.npz",
+   "sha": "9a1f205ccd11f73b",
+   "size": 44298,
+   "mtime_ns": 1792589523839489383,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_37__2022-169.npz",
+   "sha": "09f23898cbfef76f",
+   "size": 48662,
+   "mtime_ns": 1792589523849489543,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_38__2019-241.npz",
+   "sha": "3d285075d47b621f",
+   "size": 48429,
+   "mtime_ns": 1792589525482515745,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_40__2020-265.npz",
+   "sha": "10606e087f422f35",
+   "size": 51706,
+   "mtime_ns": 1792589525474515617,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_41__2019-241.npz",
+   "sha": "4668fe2c12595ad6",
+   "size": 73530,
+   "mtime_ns": 1792589525497515986,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_41__2020-177.npz",
+   "sha": "6d9307ab92f11086",
+   "size": 49155,
+   "mtime_ns": 1792589525485515793,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_45__2020-265.npz",
+   "sha": "ecb9346258bf8bc6",
+   "size": 49057,
+   "mtime_ns": 1792589525486515809,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_45__2021-129.npz",
+   "sha": "9d6bad4d07bd8b01",
+   "size": 56998,
+   "mtime_ns": 1792589523792488629,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_46__2019-241.npz",
+   "sha": "ce6a2ddc5c244bd6",
+   "size": 66781,
+   "mtime_ns": 1792589525500516034,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_46__2021-129.npz",
+   "sha": "9ff33a91eaa9a9a5",
+   "size": 50233,
+   "mtime_ns": 1792589523792488629,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_47__2019-241.npz",
+   "sha": "28dfb6c385ef6605",
+   "size": 49707,
+   "mtime_ns": 1792589525493515922,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_48__2019-145.npz",
+   "sha": "74724091f0ea9237",
+   "size": 63139,
+   "mtime_ns": 1792589528202559388,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_48__2020-177.npz",
+   "sha": "82e2d5fd9f1b20a2",
+   "size": 37045,
+   "mtime_ns": 1792589525491515890,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_51__2019-145.npz",
+   "sha": "b21c6d5ad08d3926",
+   "size": 68237,
+   "mtime_ns": 1792589527952555377,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_51__2020-177.npz",
+   "sha": "989662be4ac6de79",
+   "size": 74303,
+   "mtime_ns": 1792589525496515970,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_56__2019-241.npz",
+   "sha": "09db8ac9795501fe",
+   "size": 64798,
+   "mtime_ns": 1792589525505516114,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_56__2021-225.npz",
+   "sha": "60194a6e9efece45",
+   "size": 76034,
+   "mtime_ns": 1792589525303512873,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_56__2022-169.npz",
+   "sha": "ae5de0e59f939509",
+   "size": 64535,
+   "mtime_ns": 1792589525322513178,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_57__2019-145.npz",
+   "sha": "b5e1a2fb09918196",
+   "size": 52986,
+   "mtime_ns": 1792589527943555232,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_57__2020-265.npz",
+   "sha": "5fb9e6186d2097f6",
+   "size": 69558,
+   "mtime_ns": 1792589525497515986,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_58__2019-145.npz",
+   "sha": "d6d89484d6345aed",
+   "size": 63840,
+   "mtime_ns": 1792589528200559356,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_58__2021-225.npz",
+   "sha": "c72b568862559b5d",
+   "size": 70992,
+   "mtime_ns": 1792589526748536058,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_62__2019-145.npz",
+   "sha": "6507a9705d4d98c7",
+   "size": 62409,
+   "mtime_ns": 1792589527854553804,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_62__2019-241.npz",
+   "sha": "8c8054488c7f6f49",
+   "size": 63999,
+   "mtime_ns": 1792589526753536139,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_62__2021-225.npz",
+   "sha": "5a3e683ed392dcea",
+   "size": 69738,
+   "mtime_ns": 1792589526643534374,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_62__2021-305.npz",
+   "sha": "713bf72a2136644e",
+   "size": 70927,
+   "mtime_ns": 1792589529406578707,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_62__2022-169.npz",
+   "sha": "4cecd6e19549a7a1",
+   "size": 66957,
+   "mtime_ns": 1792589526995540022,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_63__2020-265.npz",
+   "sha": "9c0d4deb2695e223",
+   "size": 53150,
+   "mtime_ns": 1792589527022540455,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_63__2021-129.npz",
+   "sha": "90a817d36610e05d",
+   "size": 71692,
+   "mtime_ns": 1792589527023540471,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_63__2021-305.npz",
+   "sha": "935e72a3bf31d091",
+   "size": 63057,
+   "mtime_ns": 1792589529441579268,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_64__2020-177.npz",
+   "sha": "9438b087ec764fcc",
+   "size": 56649,
+   "mtime_ns": 1792589526989539925,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_65__2019-145.npz",
+   "sha": "17a7293ccc8181a8",
+   "size": 64619,
+   "mtime_ns": 1792589528237559950,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_65__2020-177.npz",
+   "sha": "44614ad5a293aa1b",
+   "size": 62853,
+   "mtime_ns": 1792589527018540391,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_65__2022-169.npz",
+   "sha": "987152ff6e3ba95e",
+   "size": 65405,
+   "mtime_ns": 1792589528203559404,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_68__2020-265.npz",
+   "sha": "20398f9e0ef360ae",
+   "size": 51418,
+   "mtime_ns": 1792589528281560656,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_73__2019-241.npz",
+   "sha": "4b5f9e57c9efb5c9",
+   "size": 72578,
+   "mtime_ns": 1792589528411562742,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_73__2021-305.npz",
+   "sha": "2df9b4a16660a7c3",
+   "size": 71275,
+   "mtime_ns": 1792589529522580568,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_76__2019-145.npz",
+   "sha": "4379e1245e31e2b0",
+   "size": 52395,
+   "mtime_ns": 1792589528414562790,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_76__2020-177.npz",
+   "sha": "a29e6a784b26d535",
+   "size": 49550,
+   "mtime_ns": 1792589528459563512,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_76__2020-265.npz",
+   "sha": "108a23c96df2f936",
+   "size": 49347,
+   "mtime_ns": 1792589528292560832,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_87__2019-145.npz",
+   "sha": "63eea95c6646bc54",
+   "size": 63003,
+   "mtime_ns": 1792589528399562549,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_87__2019-241.npz",
+   "sha": "9d887696d4bf3808",
+   "size": 49616,
+   "mtime_ns": 1792589528986571968,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_87__2020-177.npz",
+   "sha": "1ccaca81c0eda1fb",
+   "size": 54854,
+   "mtime_ns": 1792589529236575979,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_87__2020-265.npz",
+   "sha": "42a92aa098e7381c",
+   "size": 58976,
+   "mtime_ns": 1792589529276576621,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_87__2021-129.npz",
+   "sha": "44097fae27d9b50a",
+   "size": 65809,
+   "mtime_ns": 1792589529464579637,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_88__2020-177.npz",
+   "sha": "61df7a65e6317b21",
+   "size": 56656,
+   "mtime_ns": 1792589529238576011,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_88__2020-265.npz",
+   "sha": "c47f832d0831d07b",
+   "size": 45422,
+   "mtime_ns": 1792589529421578947,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1110_88__2021-225.npz",
+   "sha": "b418c6b318e04994",
+   "size": 57819,
+   "mtime_ns": 1792589529529580680,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_04__2022-169.npz",
+   "sha": "08285efd0a7dafeb",
+   "size": 62524,
+   "mtime_ns": 1792589532377626378,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2019-049.npz",
+   "sha": "b2637c39d8f25297",
+   "size": 78435,
+   "mtime_ns": 1792589532147622687,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2019-145.npz",
+   "sha": "d8c3bd9fb0b47397",
+   "size": 63144,
+   "mtime_ns": 1792589532289624965,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2019-241.npz",
+   "sha": "b06f5992d078f5d8",
+   "size": 45049,
+   "mtime_ns": 1792589532381626442,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2020-081.npz",
+   "sha": "35a680df4f05ec04",
+   "size": 71424,
+   "mtime_ns": 1792589532318625431,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2020-177.npz",
+   "sha": "d34368619183fd8f",
+   "size": 49642,
+   "mtime_ns": 1792589532587629747,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2020-265.npz",
+   "sha": "1f5ddf01cf7d8efb",
+   "size": 50696,
+   "mtime_ns": 1792589532774632747,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2020-353.npz",
+   "sha": "2d1aa9efd3e6074f",
+   "size": 68460,
+   "mtime_ns": 1792589532722631913,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2021-129.npz",
+   "sha": "8455065438304043",
+   "size": 60060,
+   "mtime_ns": 1792589533408642920,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2021-225.npz",
+   "sha": "dfbc86c0ba60a7fb",
+   "size": 45952,
+   "mtime_ns": 1792589533158638909,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2021-305.npz",
+   "sha": "12c5be7927cffc38",
+   "size": 57797,
+   "mtime_ns": 1792589533255640465,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_07__2022-169.npz",
+   "sha": "776de6ae6e670e10",
+   "size": 60214,
+   "mtime_ns": 1792589532289624965,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_08__2019-145.npz",
+   "sha": "c577779704e2c480",
+   "size": 63745,
+   "mtime_ns": 1792589532377626378,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_08__2019-241.npz",
+   "sha": "9a338eb11796e813",
+   "size": 52898,
+   "mtime_ns": 1792589532357626056,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_08__2020-177.npz",
+   "sha": "f94b7578e04d3f1d",
+   "size": 62286,
+   "mtime_ns": 1792589532593629843,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_08__2020-265.npz",
+   "sha": "cf87b8ddebddbac3",
+   "size": 55636,
+   "mtime_ns": 1792589532810633325,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_08__2021-225.npz",
+   "sha": "a05db88df7e3e804",
+   "size": 69882,
+   "mtime_ns": 1792589533163638989,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_08__2022-169.npz",
+   "sha": "279bef1e6b751378",
+   "size": 55498,
+   "mtime_ns": 1792589532564629378,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2019-049.npz",
+   "sha": "02bec24076c7f885",
+   "size": 78946,
+   "mtime_ns": 1792589533683647333,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2019-145.npz",
+   "sha": "e2f0c2e4e36ce662",
+   "size": 69884,
+   "mtime_ns": 1792589533901650831,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2019-241.npz",
+   "sha": "f10d32ae4d064a13",
+   "size": 68042,
+   "mtime_ns": 1792589533683647333,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2020-081.npz",
+   "sha": "2c9175342040d198",
+   "size": 81788,
+   "mtime_ns": 1792589534117654296,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2020-177.npz",
+   "sha": "76e35be87187a5a2",
+   "size": 61975,
+   "mtime_ns": 1792589533906650911,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2020-265.npz",
+   "sha": "b299767595a9649d",
+   "size": 56489,
+   "mtime_ns": 1792589533906650911,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2020-353.npz",
+   "sha": "366393bb514cf534",
+   "size": 59094,
+   "mtime_ns": 1792589534121654360,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2021-129.npz",
+   "sha": "63abaf8eadbcca7d",
+   "size": 67685,
+   "mtime_ns": 1792589534130654505,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2021-225.npz",
+   "sha": "83c5ccf7bfe786bb",
+   "size": 57827,
+   "mtime_ns": 1792589533981652114,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2021-305.npz",
+   "sha": "7041d2351e311a88",
+   "size": 58497,
+   "mtime_ns": 1792589534119654329,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_17__2022-169.npz",
+   "sha": "bc9271781b74386c",
+   "size": 72154,
+   "mtime_ns": 1792589534127654457,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2019-049.npz",
+   "sha": "8329996f22f997f0",
+   "size": 76322,
+   "mtime_ns": 1792589534145654746,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2019-145.npz",
+   "sha": "6eca0625ab3b30ff",
+   "size": 57925,
+   "mtime_ns": 1792589534677663282,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2019-241.npz",
+   "sha": "439fd2f1ef2bd6e4",
+   "size": 55542,
+   "mtime_ns": 1792589534314657457,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2020-177.npz",
+   "sha": "b4a55fef0b966e12",
+   "size": 53887,
+   "mtime_ns": 1792589534671663186,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2020-265.npz",
+   "sha": "d3da7fddcf6b3902",
+   "size": 54111,
+   "mtime_ns": 1792589535207671786,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2020-353.npz",
+   "sha": "02d9814734916f59",
+   "size": 69811,
+   "mtime_ns": 1792589535383674610,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2021-129.npz",
+   "sha": "c37690ff54b2ba4c",
+   "size": 51545,
+   "mtime_ns": 1792589535215671914,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2021-225.npz",
+   "sha": "7bb7c7287fe84698",
+   "size": 59316,
+   "mtime_ns": 1792589535460675845,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_18__2022-169.npz",
+   "sha": "3a517004487e59ac",
+   "size": 50913,
+   "mtime_ns": 1792589535462675877,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2019-049.npz",
+   "sha": "5103cdac28ceac79",
+   "size": 69309,
+   "mtime_ns": 1792589535383674610,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2019-145.npz",
+   "sha": "a86dd09fa3c01f39",
+   "size": 66515,
+   "mtime_ns": 1792589535434675428,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2019-241.npz",
+   "sha": "ec2111b9e333d8dc",
+   "size": 67888,
+   "mtime_ns": 1792589535672679247,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2020-081.npz",
+   "sha": "72bec5c9c419865f",
+   "size": 77271,
+   "mtime_ns": 1792589535654678958,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2020-177.npz",
+   "sha": "815c99b7aacd354e",
+   "size": 62338,
+   "mtime_ns": 1792589535462675877,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2020-265.npz",
+   "sha": "67084b3d8ff0ee6d",
+   "size": 57657,
+   "mtime_ns": 1792589535631678589,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2020-353.npz",
+   "sha": "bb52865679bd4737",
+   "size": 71336,
+   "mtime_ns": 1792589535616678348,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2021-129.npz",
+   "sha": "9d488c37391a3334",
+   "size": 61413,
+   "mtime_ns": 1792589535770680819,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2021-225.npz",
+   "sha": "d3df67bc6c3af038",
+   "size": 64502,
+   "mtime_ns": 1792589535954683772,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_28__2021-305.npz",
+   "sha": "5d757154c2818c31",
+   "size": 70571,
+   "mtime_ns": 1792589536060685473,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_46__2019-049.npz",
+   "sha": "ee1754a6715b7b55",
+   "size": 65007,
+   "mtime_ns": 1792589536424691313,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_46__2020-081.npz",
+   "sha": "3481a21c15b885ae",
+   "size": 75453,
+   "mtime_ns": 1792589536692695613,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_46__2020-177.npz",
+   "sha": "ec526e0a1464b8f9",
+   "size": 62916,
+   "mtime_ns": 1792589536691695597,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2019-049.npz",
+   "sha": "610d6ccfac25ff68",
+   "size": 68540,
+   "mtime_ns": 1792589537040701197,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2019-321.npz",
+   "sha": "91df4aff711eebac",
+   "size": 67554,
+   "mtime_ns": 1792589539501740685,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2020-081.npz",
+   "sha": "41542b3afd90b9e7",
+   "size": 62312,
+   "mtime_ns": 1792589536699695726,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2020-177.npz",
+   "sha": "e4673a1b9e96ac6f",
+   "size": 61172,
+   "mtime_ns": 1792589537022700908,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2020-265.npz",
+   "sha": "f1303426f7945433",
+   "size": 60697,
+   "mtime_ns": 1792589537047701310,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2021-129.npz",
+   "sha": "d8e52f6a99c33594",
+   "size": 59884,
+   "mtime_ns": 1792589537109702304,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2021-225.npz",
+   "sha": "14f057ec3719508e",
+   "size": 55993,
+   "mtime_ns": 1792589537134702705,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_56__2022-169.npz",
+   "sha": "1027b509f94a1091",
+   "size": 63492,
+   "mtime_ns": 1792589537243704454,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_67__2019-049.npz",
+   "sha": "9d0a9c6b3182baad",
+   "size": 82402,
+   "mtime_ns": 1792589537151702978,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_67__2020-081.npz",
+   "sha": "97846bd191f38bf3",
+   "size": 90379,
+   "mtime_ns": 1792589537302705401,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_77__2019-049.npz",
+   "sha": "34850db07a1c652c",
+   "size": 71222,
+   "mtime_ns": 1792589537467708049,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_77__2019-241.npz",
+   "sha": "18745834016d4290",
+   "size": 78874,
+   "mtime_ns": 1792589537381706669,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_77__2019-321.npz",
+   "sha": "969cc086fcd120b4",
+   "size": 74511,
+   "mtime_ns": 1792589539542741343,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_77__2020-081.npz",
+   "sha": "882996f461f0d9f0",
+   "size": 73897,
+   "mtime_ns": 1792589537960715959,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_77__2020-265.npz",
+   "sha": "c527ba73084dae17",
+   "size": 77854,
+   "mtime_ns": 1792589538031717098,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_77__2020-353.npz",
+   "sha": "248f081ac873c3ed",
+   "size": 74012,
+   "mtime_ns": 1792589538172719361,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1111_77__2021-305.npz",
+   "sha": "269b4899141a3a77",
+   "size": 74593,
+   "mtime_ns": 1792589538169719313,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1112_08__2019-321.npz",
+   "sha": "b1807567c23ddcef",
+   "size": 75188,
+   "mtime_ns": 1792589541102766374,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_58__2020-177.npz",
+   "sha": "4187d5ae54880883",
+   "size": 64420,
+   "mtime_ns": 1792589549625903131,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_67__2020-177.npz",
+   "sha": "1aa2066b0534b32e",
+   "size": 64592,
+   "mtime_ns": 1792589549615902971,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_68__2021-225.npz",
+   "sha": "ee5a17c08e1cce68",
+   "size": 40271,
+   "mtime_ns": 1792589549836906517,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_70__2021-225.npz",
+   "sha": "b116b0775d5576eb",
+   "size": 56553,
+   "mtime_ns": 1792589549857906854,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_71__2021-225.npz",
+   "sha": "6dd9a0eebd0020a9",
+   "size": 50705,
+   "mtime_ns": 1792589549834906485,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_75__2021-225.npz",
+   "sha": "d52a2b8ada970a40",
+   "size": 53391,
+   "mtime_ns": 1792589549827906373,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_76__2021-225.npz",
+   "sha": "2b182bd54b4d2e1b",
+   "size": 39810,
+   "mtime_ns": 1792589549790905779,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_76__2022-169.npz",
+   "sha": "6ac6dbb0d45eaac6",
+   "size": 56428,
+   "mtime_ns": 1792589550344914668,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_77__2022-169.npz",
+   "sha": "9796c3da3e9d903a",
+   "size": 69798,
+   "mtime_ns": 1792589550440916209,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_83__2019-241.npz",
+   "sha": "f2c76f9ee266c83c",
+   "size": 61350,
+   "mtime_ns": 1792589550209912502,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_83__2022-169.npz",
+   "sha": "0213e053578114a5",
+   "size": 57002,
+   "mtime_ns": 1792589550338914572,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_84__2021-225.npz",
+   "sha": "37cc782f1b3dae1d",
+   "size": 63647,
+   "mtime_ns": 1792589549828906389,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_84__2022-169.npz",
+   "sha": "b0f7d0c07e9ca557",
+   "size": 72468,
+   "mtime_ns": 1792589550339914588,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_85__2022-169.npz",
+   "sha": "9e777b1a5daa394f",
+   "size": 56834,
+   "mtime_ns": 1792589550312914155,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_86__2019-145.npz",
+   "sha": "18367545663da627",
+   "size": 59424,
+   "mtime_ns": 1792589550473916738,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_86__2021-225.npz",
+   "sha": "be5769a625406b59",
+   "size": 36817,
+   "mtime_ns": 1792589549805906020,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_86__2022-169.npz",
+   "sha": "c713704102cb58ea",
+   "size": 54837,
+   "mtime_ns": 1792589550346914700,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_87__2019-145.npz",
+   "sha": "a416e493e43ca7c1",
+   "size": 60299,
+   "mtime_ns": 1792589550717920653,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_87__2019-241.npz",
+   "sha": "3930ee8ae7d23c97",
+   "size": 77482,
+   "mtime_ns": 1792589550742921054,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_87__2021-225.npz",
+   "sha": "cb1e2e9b383d61bc",
+   "size": 39311,
+   "mtime_ns": 1792589550616919033,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_87__2022-169.npz",
+   "sha": "cb8c60cd7d39f9a2",
+   "size": 67628,
+   "mtime_ns": 1792589551011925371,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1209_88__2022-169.npz",
+   "sha": "dfbaa987ba3aa2ba",
+   "size": 61127,
+   "mtime_ns": 1792589551007925307,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_01__2021-225.npz",
+   "sha": "1362150d82771ac8",
+   "size": 73266,
+   "mtime_ns": 1792589553884971471,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_02__2022-169.npz",
+   "sha": "9e56126eb8d583e8",
+   "size": 45008,
+   "mtime_ns": 1792589554098974904,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_10__2022-169.npz",
+   "sha": "9551fd4bc1059157",
+   "size": 47382,
+   "mtime_ns": 1792589554100974936,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_12__2019-241.npz",
+   "sha": "375c9ca97026d846",
+   "size": 60936,
+   "mtime_ns": 1792589554358979076,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_13__2020-177.npz",
+   "sha": "2054a33956fba870",
+   "size": 59828,
+   "mtime_ns": 1792589554203976589,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_13__2021-225.npz",
+   "sha": "dc8fe8219a228fdc",
+   "size": 69293,
+   "mtime_ns": 1792589554103974985,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_18__2021-225.npz",
+   "sha": "d38898c153a7c885",
+   "size": 68372,
+   "mtime_ns": 1792589553883971454,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_22__2021-225.npz",
+   "sha": "28b9afd17d2ee1df",
+   "size": 69511,
+   "mtime_ns": 1792589554104975001,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_23__2019-145.npz",
+   "sha": "ed63aacdf8d8df4d",
+   "size": 65746,
+   "mtime_ns": 1792589554836986746,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_24__2019-241.npz",
+   "sha": "70ebb8c6827c5687",
+   "size": 77755,
+   "mtime_ns": 1792589554367979221,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_24__2021-129.npz",
+   "sha": "f1036cec824e10d5",
+   "size": 58204,
+   "mtime_ns": 1792589554331978643,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_27__2019-145.npz",
+   "sha": "531332065a1d6b26",
+   "size": 67506,
+   "mtime_ns": 1792589554355979028,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_27__2019-241.npz",
+   "sha": "08784b6b752c6214",
+   "size": 64535,
+   "mtime_ns": 1792589554351978964,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_34__2020-177.npz",
+   "sha": "34458477c8248be3",
+   "size": 62647,
+   "mtime_ns": 1792589554113975145,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_37__2019-241.npz",
+   "sha": "58acd11e2f08fec0",
+   "size": 71784,
+   "mtime_ns": 1792589554350978948,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_37__2021-129.npz",
+   "sha": "4b37b5d7aefb7b35",
+   "size": 46411,
+   "mtime_ns": 1792589554352978980,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_40__2019-241.npz",
+   "sha": "52d71c1835db019b",
+   "size": 57002,
+   "mtime_ns": 1792589555400995796,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_40__2021-129.npz",
+   "sha": "00d53976b96d421c",
+   "size": 57518,
+   "mtime_ns": 1792589555693000482,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_43__2019-241.npz",
+   "sha": "e18f53b34d3c209e",
+   "size": 51701,
+   "mtime_ns": 1792589555998005375,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_43__2022-169.npz",
+   "sha": "800f03974e93823d",
+   "size": 52213,
+   "mtime_ns": 1792589555692000465,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_44__2022-169.npz",
+   "sha": "f58322e20b9b285c",
+   "size": 47651,
+   "mtime_ns": 1792589555692000465,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_47__2019-145.npz",
+   "sha": "04e39ecd8d7afe28",
+   "size": 59474,
+   "mtime_ns": 1792589555717000867,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_48__2019-145.npz",
+   "sha": "b31b96e30e9a334d",
+   "size": 51805,
+   "mtime_ns": 1792589555677000225,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_48__2020-177.npz",
+   "sha": "46cb575c3f8dcaf7",
+   "size": 55341,
+   "mtime_ns": 1792589555957004718,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_50__2020-265.npz",
+   "sha": "c170bffb820bf145",
+   "size": 57672,
+   "mtime_ns": 1792589558569046630,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_50__2021-225.npz",
+   "sha": "8ae1046747a67da5",
+   "size": 34054,
+   "mtime_ns": 1792589555995005327,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_51__2022-169.npz",
+   "sha": "7fd596c3b0298f4e",
+   "size": 53225,
+   "mtime_ns": 1792589556154007879,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_52__2021-225.npz",
+   "sha": "65774509e036d1d8",
+   "size": 39964,
+   "mtime_ns": 1792589556133007542,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_53__2019-241.npz",
+   "sha": "f48d9bfaf9070293",
+   "size": 61444,
+   "mtime_ns": 1792589556146007750,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_54__2020-177.npz",
+   "sha": "086922297598815e",
+   "size": 61862,
+   "mtime_ns": 1792589556477013061,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_54__2020-265.npz",
+   "sha": "772217139bd270ee",
+   "size": 55238,
+   "mtime_ns": 1792589558566046582,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_54__2021-129.npz",
+   "sha": "e48da8c264d5e038",
+   "size": 44353,
+   "mtime_ns": 1792589556855019127,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_55__2019-145.npz",
+   "sha": "60a54307a318800d",
+   "size": 59867,
+   "mtime_ns": 1792589557239025288,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_55__2019-241.npz",
+   "sha": "cf74d99ac4715060",
+   "size": 50359,
+   "mtime_ns": 1792589557568030568,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_55__2020-177.npz",
+   "sha": "be6d64ab7da1348e",
+   "size": 51696,
+   "mtime_ns": 1792589557345026989,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_55__2021-129.npz",
+   "sha": "5a51a207236adef5",
+   "size": 49632,
+   "mtime_ns": 1792589557258025593,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_56__2021-129.npz",
+   "sha": "3b37eb82fbb3e1b8",
+   "size": 60438,
+   "mtime_ns": 1792589557577030712,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_58__2022-169.npz",
+   "sha": "a7f0c17ad0acff8c",
+   "size": 35569,
+   "mtime_ns": 1792589557589030905,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_64__2020-177.npz",
+   "sha": "1c3fae44e88bd5e6",
+   "size": 54786,
+   "mtime_ns": 1792589557574030664,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_65__2021-129.npz",
+   "sha": "ac84d1d0a23e291b",
+   "size": 47098,
+   "mtime_ns": 1792589557579030744,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_67__2022-169.npz",
+   "sha": "91c1a29ef857932e",
+   "size": 58699,
+   "mtime_ns": 1792589557583030808,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_68__2022-169.npz",
+   "sha": "e5ea5316d2aa76bb",
+   "size": 39083,
+   "mtime_ns": 1792589557603031129,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_71__2019-145.npz",
+   "sha": "4a6e23676fa62e8e",
+   "size": 55439,
+   "mtime_ns": 1792589557712032878,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_75__2019-145.npz",
+   "sha": "5b77f4233179e54c",
+   "size": 54350,
+   "mtime_ns": 1792589557848035060,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_76__2020-265.npz",
+   "sha": "2ce752df9a3b9c47",
+   "size": 64613,
+   "mtime_ns": 1792589558578046774,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_77__2020-265.npz",
+   "sha": "1ece7e7ac18cf39c",
+   "size": 74031,
+   "mtime_ns": 1792589558772049887,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_77__2021-129.npz",
+   "sha": "dac4feeb4d34b297",
+   "size": 60390,
+   "mtime_ns": 1792589558780050015,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_77__2021-225.npz",
+   "sha": "345e78e99a521789",
+   "size": 41826,
+   "mtime_ns": 1792589558770049855,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_78__2020-177.npz",
+   "sha": "1fc416528073a000",
+   "size": 64970,
+   "mtime_ns": 1792589558849051122,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_81__2019-321.npz",
+   "sha": "af2068fada1f1e8c",
+   "size": 65234,
+   "mtime_ns": 1792589561676096485,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_81__2020-265.npz",
+   "sha": "a1ea8ccc694ea395",
+   "size": 41295,
+   "mtime_ns": 1792589559108055278,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_82__2019-321.npz",
+   "sha": "1714a7679319bf53",
+   "size": 73993,
+   "mtime_ns": 1792589561732097383,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_83__2019-321.npz",
+   "sha": "4074d6b32f4acfd0",
+   "size": 64315,
+   "mtime_ns": 1792589561707096982,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_84__2019-321.npz",
+   "sha": "115c3196879d21fc",
+   "size": 68611,
+   "mtime_ns": 1792589561668096356,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_84__2020-081.npz",
+   "sha": "7837729dbe3908cb",
+   "size": 70467,
+   "mtime_ns": 1792589561708096998,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_84__2020-265.npz",
+   "sha": "fecbee288ef21320",
+   "size": 62957,
+   "mtime_ns": 1792589559128055599,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_84__2021-225.npz",
+   "sha": "d736c5bd72be7ab1",
+   "size": 40592,
+   "mtime_ns": 1792589559092055022,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_85__2019-321.npz",
+   "sha": "49128175aa7cfcb1",
+   "size": 68596,
+   "mtime_ns": 1792589561705096950,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_86__2020-265.npz",
+   "sha": "7ad211f34e0384aa",
+   "size": 53471,
+   "mtime_ns": 1792589559730065259,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1210_87__2020-265.npz",
+   "sha": "2f190b6ad45aa166",
+   "size": 63317,
+   "mtime_ns": 1792589559906068083,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_00__2021-225.npz",
+   "sha": "435bc9c3f9645b15",
+   "size": 40715,
+   "mtime_ns": 1792589561910100239,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_01__2020-265.npz",
+   "sha": "aa45b19006acd88a",
+   "size": 46405,
+   "mtime_ns": 1792589562834115066,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_01__2022-169.npz",
+   "sha": "ad8fc6d1b92fdf62",
+   "size": 36573,
+   "mtime_ns": 1792589562685112675,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_02__2019-145.npz",
+   "sha": "0030257eaae3114d",
+   "size": 50574,
+   "mtime_ns": 1792589562579110974,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_04__2019-145.npz",
+   "sha": "09610d2b2450fc2e",
+   "size": 61303,
+   "mtime_ns": 1792589562580110990,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_05__2019-241.npz",
+   "sha": "4d12f048d4a2cd28",
+   "size": 63041,
+   "mtime_ns": 1792589563462125143,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_05__2020-081.npz",
+   "sha": "3180eca3a2cb5a53",
+   "size": 55956,
+   "mtime_ns": 1792589562846115258,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_05__2022-169.npz",
+   "sha": "e5340f54e22c60b1",
+   "size": 57387,
+   "mtime_ns": 1792589562661112290,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_06__2021-129.npz",
+   "sha": "514ab9b765388f49",
+   "size": 57228,
+   "mtime_ns": 1792589563478125400,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_06__2022-169.npz",
+   "sha": "4f896d3df66ebfbc",
+   "size": 54728,
+   "mtime_ns": 1792589562658112242,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_12__2019-145.npz",
+   "sha": "efbc309597ef7a0f",
+   "size": 42264,
+   "mtime_ns": 1792589563221121276,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_12__2019-241.npz",
+   "sha": "16ae4e3b00e07f48",
+   "size": 54318,
+   "mtime_ns": 1792589563249121725,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_12__2019-321.npz",
+   "sha": "7e9a094ea52bce79",
+   "size": 63848,
+   "mtime_ns": 1792589565731161551,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_13__2019-145.npz",
+   "sha": "d331a241aaabb7e2",
+   "size": 40060,
+   "mtime_ns": 1792589563011117906,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_18__2019-321.npz",
+   "sha": "edb78114bbda15a5",
+   "size": 70441,
+   "mtime_ns": 1792589565735161616,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_21__2021-225.npz",
+   "sha": "2493208f70e5fd05",
+   "size": 48025,
+   "mtime_ns": 1792589563033118259,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_23__2019-241.npz",
+   "sha": "f50febb96c46354a",
+   "size": 43872,
+   "mtime_ns": 1792589563224121324,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_23__2021-225.npz",
+   "sha": "99a8fce12248e83a",
+   "size": 47327,
+   "mtime_ns": 1792589563577126988,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_24__2019-321.npz",
+   "sha": "8a85358fdf2fe664",
+   "size": 72249,
+   "mtime_ns": 1792589565736161632,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_25__2020-353.npz",
+   "sha": "4b735a2c17f012db",
+   "size": 64383,
+   "mtime_ns": 1792589566351171500,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_26__2020-177.npz",
+   "sha": "ac00a44e568f6227",
+   "size": 37223,
+   "mtime_ns": 1792589566552174725,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_26__2021-305.npz",
+   "sha": "e47c2227c1c5ac1b",
+   "size": 68589,
+   "mtime_ns": 1792589566605175576,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_26__2022-169.npz",
+   "sha": "d552a58fcbf3cc71",
+   "size": 50907,
+   "mtime_ns": 1792589564091135236,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_27__2019-145.npz",
+   "sha": "51f87f91b1a1fba6",
+   "size": 52911,
+   "mtime_ns": 1792589564122135733,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_27__2020-177.npz",
+   "sha": "cbdf716a24864557",
+   "size": 44776,
+   "mtime_ns": 1792589566604175560,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_28__2019-145.npz",
+   "sha": "9c597a20c3eedddb",
+   "size": 54304,
+   "mtime_ns": 1792589564107135493,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_28__2020-177.npz",
+   "sha": "5a92be8ab95e27eb",
+   "size": 38545,
+   "mtime_ns": 1792589566606175592,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_31__2020-265.npz",
+   "sha": "908964e1511d27c9",
+   "size": 52745,
+   "mtime_ns": 1792589564804146677,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_32__2020-177.npz",
+   "sha": "3f5e4cf7b17ad159",
+   "size": 50898,
+   "mtime_ns": 1792589566607175608,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_33__2019-145.npz",
+   "sha": "b3e69d3353ab3124",
+   "size": 50583,
+   "mtime_ns": 1792589564812146805,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_33__2021-129.npz",
+   "sha": "eaf5e0b7197b51af",
+   "size": 62299,
+   "mtime_ns": 1792589564793146500,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_34__2019-321.npz",
+   "sha": "558de963853b3f6a",
+   "size": 65780,
+   "mtime_ns": 1792589565680160733,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_34__2020-265.npz",
+   "sha": "71d85c37e76f9fa5",
+   "size": 60212,
+   "mtime_ns": 1792589565224153416,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_35__2020-353.npz",
+   "sha": "b89680b95cda89f6",
+   "size": 65705,
+   "mtime_ns": 1792589566371171821,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_36__2019-241.npz",
+   "sha": "c5c68de908db3a11",
+   "size": 47565,
+   "mtime_ns": 1792589565673160621,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_36__2020-177.npz",
+   "sha": "7a73e7e9247be2b5",
+   "size": 38836,
+   "mtime_ns": 1792589566554174757,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_37__2019-241.npz",
+   "sha": "c6a2e46e3fa4c4ca",
+   "size": 50475,
+   "mtime_ns": 1792589566306170778,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_37__2020-265.npz",
+   "sha": "d3712e3e9c6ed7b7",
+   "size": 52328,
+   "mtime_ns": 1792589566131167970,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_37__2021-129.npz",
+   "sha": "174d6b50efdf09a3",
+   "size": 57916,
+   "mtime_ns": 1792589566885180069,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_37__2022-169.npz",
+   "sha": "f096d1457e1dcdad",
+   "size": 48063,
+   "mtime_ns": 1792589566978181561,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_38__2020-081.npz",
+   "sha": "62edecd1b064cb2e",
+   "size": 66982,
+   "mtime_ns": 1792589566986181689,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_38__2021-225.npz",
+   "sha": "bdcfea87e3bedcbe",
+   "size": 53853,
+   "mtime_ns": 1792589566962181304,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_40__2020-177.npz",
+   "sha": "1afe19016949658c",
+   "size": 60928,
+   "mtime_ns": 1792589567661192521,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_41__2020-081.npz",
+   "sha": "eda421588e78738b",
+   "size": 53568,
+   "mtime_ns": 1792589567665192585,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_43__2019-145.npz",
+   "sha": "2fa890cec335f766",
+   "size": 53606,
+   "mtime_ns": 1792589567931196853,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_43__2019-321.npz",
+   "sha": "08bc6a0538624103",
+   "size": 52014,
+   "mtime_ns": 1792589567917196628,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_43__2020-177.npz",
+   "sha": "84acc144fe9d4251",
+   "size": 47457,
+   "mtime_ns": 1792589567673192713,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_43__2022-169.npz",
+   "sha": "fbdfe804ccc47848",
+   "size": 44476,
+   "mtime_ns": 1792589567926196773,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_45__2019-049.npz",
+   "sha": "3bcbd9c8bbf52004",
+   "size": 65277,
+   "mtime_ns": 1792589570938245104,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_45__2020-081.npz",
+   "sha": "0897247f4fe09c24",
+   "size": 43349,
+   "mtime_ns": 1792589568275202373,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_45__2020-177.npz",
+   "sha": "997ded1d1c2445e3",
+   "size": 51578,
+   "mtime_ns": 1792589568265202212,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_47__2019-049.npz",
+   "sha": "2a7e1a2ef08c30f8",
+   "size": 55123,
+   "mtime_ns": 1792589570940245136,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_47__2020-265.npz",
+   "sha": "8d2817f073d9796c",
+   "size": 49800,
+   "mtime_ns": 1792589568351203593,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_47__2021-129.npz",
+   "sha": "2ce5e030195f9138",
+   "size": 52314,
+   "mtime_ns": 1792589567933196885,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_47__2021-225.npz",
+   "sha": "2415ef7a1f410d0d",
+   "size": 55985,
+   "mtime_ns": 1792589568468205470,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_47__2022-169.npz",
+   "sha": "41fece91cffdbbec",
+   "size": 50031,
+   "mtime_ns": 1792589568455205261,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_48__2020-353.npz",
+   "sha": "40fbd985e8e100b8",
+   "size": 62168,
+   "mtime_ns": 1792589568843211487,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_48__2021-129.npz",
+   "sha": "64a7821b0ef61660",
+   "size": 52134,
+   "mtime_ns": 1792589568266202229,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_50__2019-049.npz",
+   "sha": "9cecf04c73505c55",
+   "size": 83648,
+   "mtime_ns": 1792589571019246404,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_55__2019-049.npz",
+   "sha": "10915ce44ee5244b",
+   "size": 72453,
+   "mtime_ns": 1792589571368252004,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_56__2019-321.npz",
+   "sha": "48862e884e95ce78",
+   "size": 49649,
+   "mtime_ns": 1792589569053214857,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_56__2021-129.npz",
+   "sha": "e2d4462bfeb14a01",
+   "size": 48877,
+   "mtime_ns": 1792589569472221580,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_57__2019-049.npz",
+   "sha": "8c54ffc9f3b6d6a7",
+   "size": 57595,
+   "mtime_ns": 1792589571019246404,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_57__2019-241.npz",
+   "sha": "2d47d2c9bac0e57b",
+   "size": 45160,
+   "mtime_ns": 1792589569604223698,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_57__2020-353.npz",
+   "sha": "00b81b7b72e223db",
+   "size": 73531,
+   "mtime_ns": 1792589569642224308,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_60__2021-305.npz",
+   "sha": "bc40d8014d4b1d14",
+   "size": 65908,
+   "mtime_ns": 1792589569961229427,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_63__2020-265.npz",
+   "sha": "18cd80ca11c84910",
+   "size": 68317,
+   "mtime_ns": 1792589569607223746,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_63__2021-129.npz",
+   "sha": "d9669e8c612fca9e",
+   "size": 65574,
+   "mtime_ns": 1792589569944229154,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_66__2021-129.npz",
+   "sha": "141619f2b6d73401",
+   "size": 41769,
+   "mtime_ns": 1792589569961229427,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_66__2022-169.npz",
+   "sha": "5fc8db92a27d2d9b",
+   "size": 36797,
+   "mtime_ns": 1792589569964229475,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_67__2021-225.npz",
+   "sha": "f2e751088180cb5e",
+   "size": 54839,
+   "mtime_ns": 1792589570283234594,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_68__2019-241.npz",
+   "sha": "31d31be48db82e5f",
+   "size": 54072,
+   "mtime_ns": 1792589570738241895,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_68__2021-305.npz",
+   "sha": "755062d493450485",
+   "size": 67455,
+   "mtime_ns": 1792589570735241847,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_70__2021-305.npz",
+   "sha": "ae41aeb926928b9a",
+   "size": 52502,
+   "mtime_ns": 1792589571399252501,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_71__2019-049.npz",
+   "sha": "1852790e39126161",
+   "size": 80232,
+   "mtime_ns": 1792589571141248361,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_71__2021-225.npz",
+   "sha": "46ff785ea98b4ac6",
+   "size": 67953,
+   "mtime_ns": 1792589571400252517,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_72__2020-265.npz",
+   "sha": "ee5bc0f478f3f8c2",
+   "size": 47422,
+   "mtime_ns": 1792589571405252598,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_73__2020-265.npz",
+   "sha": "ba7f965b1adcee3e",
+   "size": 52023,
+   "mtime_ns": 1792589572093263637,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_73__2020-353.npz",
+   "sha": "3f594ba670dfd029",
+   "size": 51811,
+   "mtime_ns": 1792589572095263670,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_74__2020-081.npz",
+   "sha": "840e756f8c9fe05b",
+   "size": 46445,
+   "mtime_ns": 1792589571399252501,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_75__2020-081.npz",
+   "sha": "72f181c347086ce6",
+   "size": 44097,
+   "mtime_ns": 1792589571404252582,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_76__2019-241.npz",
+   "sha": "2d198d21725da44f",
+   "size": 49255,
+   "mtime_ns": 1792589572151264568,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_77__2019-321.npz",
+   "sha": "60bf9f8b7bed50d7",
+   "size": 57524,
+   "mtime_ns": 1792589572371268098,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_78__2020-081.npz",
+   "sha": "3013673218cbb6ab",
+   "size": 43020,
+   "mtime_ns": 1792589572259266301,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_78__2020-353.npz",
+   "sha": "667614c629373358",
+   "size": 50837,
+   "mtime_ns": 1792589572653272623,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_78__2021-225.npz",
+   "sha": "36aa93ea36918237",
+   "size": 48036,
+   "mtime_ns": 1792589572498270136,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_80__2021-305.npz",
+   "sha": "71b14beb2ceb3253",
+   "size": 62097,
+   "mtime_ns": 1792589572362267954,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_81__2020-353.npz",
+   "sha": "87e096248f60979b",
+   "size": 57319,
+   "mtime_ns": 1792589572551270987,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_81__2021-305.npz",
+   "sha": "8a7718f3b7e59fdf",
+   "size": 57940,
+   "mtime_ns": 1792589572657272688,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_82__2019-049.npz",
+   "sha": "a3e72fb5a6f79799",
+   "size": 56572,
+   "mtime_ns": 1792589572836275560,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_82__2019-321.npz",
+   "sha": "21e5eb4661ba4863",
+   "size": 62336,
+   "mtime_ns": 1792589572950277389,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_82__2020-353.npz",
+   "sha": "4d59ac4f9a4f317b",
+   "size": 50586,
+   "mtime_ns": 1792589572505270249,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_86__2019-049.npz",
+   "sha": "9f3ab811b1a97272",
+   "size": 67430,
+   "mtime_ns": 1792589572822275335,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1211_86__2020-081.npz",
+   "sha": "cd2d48c5cfbbffec",
+   "size": 50096,
+   "mtime_ns": 1792589572717273650,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_01__2019-321.npz",
+   "sha": "6bbea776f2da0f3f",
+   "size": 61007,
+   "mtime_ns": 1792589575360316061,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_01__2021-129.npz",
+   "sha": "597470d0b76832ba",
+   "size": 60073,
+   "mtime_ns": 1792589576234330085,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_02__2019-049.npz",
+   "sha": "5edf4c3e7cf67ea4",
+   "size": 72222,
+   "mtime_ns": 1792589576045327053,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_02__2021-225.npz",
+   "sha": "f6f3ec4b23ff1e29",
+   "size": 54384,
+   "mtime_ns": 1792589576239330166,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_02__2022-169.npz",
+   "sha": "efaaca9f337b5c03",
+   "size": 51089,
+   "mtime_ns": 1792589576230330021,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_07__2021-305.npz",
+   "sha": "33a686089edf7b9d",
+   "size": 71726,
+   "mtime_ns": 1792589576406332845,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_08__2020-081.npz",
+   "sha": "5a36aaa322ac5825",
+   "size": 61777,
+   "mtime_ns": 1792589576260330503,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_08__2020-177.npz",
+   "sha": "e4d1d28fa6005956",
+   "size": 55821,
+   "mtime_ns": 1792589576500334354,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_08__2021-305.npz",
+   "sha": "f5955ccea37b81ef",
+   "size": 58619,
+   "mtime_ns": 1792589576401332765,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_13__2019-321.npz",
+   "sha": "8e3d10fcb328f9e2",
+   "size": 62688,
+   "mtime_ns": 1792589575376316318,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_13__2020-265.npz",
+   "sha": "f53e473856027bdd",
+   "size": 68833,
+   "mtime_ns": 1792589577309347335,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_14__2019-241.npz",
+   "sha": "e146d859b0536b77",
+   "size": 61707,
+   "mtime_ns": 1792589576847339922,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_14__2020-265.npz",
+   "sha": "a078a8c5850ae49c",
+   "size": 67782,
+   "mtime_ns": 1792589577305347271,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_15__2020-081.npz",
+   "sha": "dd8d99194956cdb7",
+   "size": 46224,
+   "mtime_ns": 1792589576272330695,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_16__2019-049.npz",
+   "sha": "00bcfd6c1db441fe",
+   "size": 66074,
+   "mtime_ns": 1792589576041326988,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_17__2020-081.npz",
+   "sha": "e2e3d48549ec1040",
+   "size": 59534,
+   "mtime_ns": 1792589576263330551,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_18__2019-241.npz",
+   "sha": "0d6cf935b5a6826e",
+   "size": 49204,
+   "mtime_ns": 1792589576882340484,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_18__2020-081.npz",
+   "sha": "edc6ad57bfe51fb7",
+   "size": 60043,
+   "mtime_ns": 1792589576782338879,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_18__2021-225.npz",
+   "sha": "34c77979af3bff8f",
+   "size": 56795,
+   "mtime_ns": 1792589577603352053,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_22__2021-305.npz",
+   "sha": "0d46499a38e79c38",
+   "size": 62069,
+   "mtime_ns": 1792589577480350079,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_23__2019-145.npz",
+   "sha": "79bfeb3a258cae51",
+   "size": 51753,
+   "mtime_ns": 1792589580602400176,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_23__2019-241.npz",
+   "sha": "3a1db22f135dfdd6",
+   "size": 59363,
+   "mtime_ns": 1792589577957357733,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_23__2021-225.npz",
+   "sha": "21916ef3d7aab250",
+   "size": 65609,
+   "mtime_ns": 1792589577841355872,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_24__2019-049.npz",
+   "sha": "bf3cfdfb76f624f5",
+   "size": 61563,
+   "mtime_ns": 1792589577951357637,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_24__2019-145.npz",
+   "sha": "5f845b6b24fd3da0",
+   "size": 56174,
+   "mtime_ns": 1792589580623400513,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_24__2020-265.npz",
+   "sha": "7e58be8410c2d264",
+   "size": 65767,
+   "mtime_ns": 1792589578131360525,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_24__2020-353.npz",
+   "sha": "c6308cecf3dc4ee2",
+   "size": 66941,
+   "mtime_ns": 1792589580627400577,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_25__2019-321.npz",
+   "sha": "2eb37dcd504a873b",
+   "size": 64577,
+   "mtime_ns": 1792589577960357781,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_27__2020-353.npz",
+   "sha": "7432d9814cda90cc",
+   "size": 58021,
+   "mtime_ns": 1792589580633400674,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_33__2019-145.npz",
+   "sha": "32a1a04c68b09c99",
+   "size": 53275,
+   "mtime_ns": 1792589580615400385,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_33__2020-177.npz",
+   "sha": "2048849a343ced81",
+   "size": 54026,
+   "mtime_ns": 1792589578707369768,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_34__2019-049.npz",
+   "sha": "c4fc8f34d9784ce1",
+   "size": 55094,
+   "mtime_ns": 1792589578151360846,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_34__2019-145.npz",
+   "sha": "bbae379c61fa85fc",
+   "size": 46617,
+   "mtime_ns": 1792589580710401909,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_34__2019-241.npz",
+   "sha": "6f2b76cb28575c78",
+   "size": 49280,
+   "mtime_ns": 1792589578707369768,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_35__2019-145.npz",
+   "sha": "02ee244c3da2eae5",
+   "size": 38877,
+   "mtime_ns": 1792589580525398941,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_36__2021-305.npz",
+   "sha": "4f72f21540bb7da7",
+   "size": 56093,
+   "mtime_ns": 1792589579202377711,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_44__2019-145.npz",
+   "sha": "1fe77dd5a913d682",
+   "size": 42242,
+   "mtime_ns": 1792589580527398973,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_44__2020-177.npz",
+   "sha": "4dbc87940060e194",
+   "size": 55591,
+   "mtime_ns": 1792589579590383937,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_44__2021-129.npz",
+   "sha": "97f39bccdaf9a9e6",
+   "size": 56643,
+   "mtime_ns": 1792589579583383825,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_45__2019-145.npz",
+   "sha": "34c7fad8e242a83c",
+   "size": 41037,
+   "mtime_ns": 1792589580614400369,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_45__2020-353.npz",
+   "sha": "28a370dafcae2e15",
+   "size": 57142,
+   "mtime_ns": 1792589580617400417,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_47__2019-321.npz",
+   "sha": "b3d6277a15de625c",
+   "size": 66237,
+   "mtime_ns": 1792589579668385189,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_47__2021-305.npz",
+   "sha": "0a75ceb41da57078",
+   "size": 47524,
+   "mtime_ns": 1792589580088391928,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_48__2019-049.npz",
+   "sha": "874756f146f9a5a1",
+   "size": 50423,
+   "mtime_ns": 1792589580015390757,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_52__2020-081.npz",
+   "sha": "a4ebdb491df06132",
+   "size": 85717,
+   "mtime_ns": 1792589581169409275,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_54__2019-321.npz",
+   "sha": "656b7f7a9763b391",
+   "size": 50561,
+   "mtime_ns": 1792589581717418068,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_54__2020-177.npz",
+   "sha": "6e4c6864fe4e4972",
+   "size": 52706,
+   "mtime_ns": 1792589581229410237,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_54__2021-129.npz",
+   "sha": "fc7e2577556112b7",
+   "size": 50050,
+   "mtime_ns": 1792589581229410237,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_54__2021-225.npz",
+   "sha": "44bc65603edf0597",
+   "size": 48808,
+   "mtime_ns": 1792589581828419849,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_55__2019-145.npz",
+   "sha": "a956d1174b810811",
+   "size": 40037,
+   "mtime_ns": 1792589582201425835,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_55__2020-177.npz",
+   "sha": "a924966344f9fb44",
+   "size": 58391,
+   "mtime_ns": 1792589582180425498,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_55__2020-265.npz",
+   "sha": "d0a7691aa9584c52",
+   "size": 47924,
+   "mtime_ns": 1792589582176425433,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_55__2021-129.npz",
+   "sha": "8a0441e01798dbe8",
+   "size": 45830,
+   "mtime_ns": 1792589582365428466,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_55__2021-225.npz",
+   "sha": "3827790617e2e5fe",
+   "size": 43834,
+   "mtime_ns": 1792589582656433136,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_56__2020-081.npz",
+   "sha": "e19ffd203ac025a7",
+   "size": 60619,
+   "mtime_ns": 1792589582364428450,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_56__2020-177.npz",
+   "sha": "52966c816eceee97",
+   "size": 47815,
+   "mtime_ns": 1792589582870436570,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_56__2020-265.npz",
+   "sha": "a91fd03515e96b36",
+   "size": 48639,
+   "mtime_ns": 1792589582395428948,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_56__2021-225.npz",
+   "sha": "b7ab80713a2d65f0",
+   "size": 54162,
+   "mtime_ns": 1792589582370428546,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_56__2021-305.npz",
+   "sha": "01fa3490a63aeee6",
+   "size": 64700,
+   "mtime_ns": 1792589582943437741,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_58__2021-305.npz",
+   "sha": "53b4e0403d9cf7df",
+   "size": 48976,
+   "mtime_ns": 1792589582409429172,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_61__2020-353.npz",
+   "sha": "9244d0ae875b018c",
+   "size": 76651,
+   "mtime_ns": 1792589583398445042,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_63__2019-049.npz",
+   "sha": "2656749f67080650",
+   "size": 78386,
+   "mtime_ns": 1792589583023439025,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_67__2019-321.npz",
+   "sha": "72bbe3007c0f1fba",
+   "size": 58681,
+   "mtime_ns": 1792589583348444240,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_67__2021-129.npz",
+   "sha": "69bab5a7231a3acc",
+   "size": 54725,
+   "mtime_ns": 1792589583566447738,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_68__2019-049.npz",
+   "sha": "d4161d5624df94da",
+   "size": 69577,
+   "mtime_ns": 1792589583811451669,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_68__2020-177.npz",
+   "sha": "b047480d84683a19",
+   "size": 51341,
+   "mtime_ns": 1792589583829451958,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_72__2019-241.npz",
+   "sha": "22e32965437c9f10",
+   "size": 61633,
+   "mtime_ns": 1792589584082456018,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_72__2020-353.npz",
+   "sha": "c330f2e61d875337",
+   "size": 54816,
+   "mtime_ns": 1792589583825451894,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_77__2021-129.npz",
+   "sha": "4d5038df88af41e1",
+   "size": 64290,
+   "mtime_ns": 1792589584104456371,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_78__2019-241.npz",
+   "sha": "168daa1932e83d86",
+   "size": 71701,
+   "mtime_ns": 1792589583830451974,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_78__2019-321.npz",
+   "sha": "a894d1e5cc6d72aa",
+   "size": 59953,
+   "mtime_ns": 1792589584104456371,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_84__2020-081.npz",
+   "sha": "b812b0cffec4f325",
+   "size": 49211,
+   "mtime_ns": 1792589584097456259,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_85__2020-353.npz",
+   "sha": "c90b7deacc925bb0",
+   "size": 54430,
+   "mtime_ns": 1792589584088456114,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_85__2021-305.npz",
+   "sha": "19cc805d2477be01",
+   "size": 68947,
+   "mtime_ns": 1792589584226458329,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_87__2019-241.npz",
+   "sha": "4a3cf8c1f1c4a3fd",
+   "size": 55236,
+   "mtime_ns": 1792589584574463913,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_87__2019-321.npz",
+   "sha": "69cbc07cd10c8156",
+   "size": 60392,
+   "mtime_ns": 1792589584557463640,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_87__2020-265.npz",
+   "sha": "0dfb653d2806b5e0",
+   "size": 53823,
+   "mtime_ns": 1792589584645465052,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_87__2021-129.npz",
+   "sha": "79842dbc6cb91b47",
+   "size": 48948,
+   "mtime_ns": 1792589584597464282,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_87__2021-225.npz",
+   "sha": "ead54dd71889a831",
+   "size": 48574,
+   "mtime_ns": 1792589585063471760,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_88__2019-049.npz",
+   "sha": "c52a1ecd5ed9f80b",
+   "size": 69754,
+   "mtime_ns": 1792589585142473027,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_88__2020-265.npz",
+   "sha": "117b215c32bc886d",
+   "size": 46530,
+   "mtime_ns": 1792589584579463993,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_88__2020-353.npz",
+   "sha": "79840b5802844def",
+   "size": 52461,
+   "mtime_ns": 1792589585191473814,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1212_88__2021-225.npz",
+   "sha": "435478214767f4d3",
+   "size": 50498,
+   "mtime_ns": 1792589585032471262,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_06__2019-049.npz",
+   "sha": "cff29533eb68a36d",
+   "size": 63681,
+   "mtime_ns": 1792589587541511523,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_06__2019-321.npz",
+   "sha": "8dc134c8f17aa118",
+   "size": 79040,
+   "mtime_ns": 1792589587974518471,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_06__2020-081.npz",
+   "sha": "0e0dd08e9012ea3d",
+   "size": 52379,
+   "mtime_ns": 1792589588133521023,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_06__2020-265.npz",
+   "sha": "2236bd2278dfb524",
+   "size": 53965,
+   "mtime_ns": 1792589587698514042,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_06__2020-353.npz",
+   "sha": "b4251ae634c5fcf1",
+   "size": 63150,
+   "mtime_ns": 1792589587969518391,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_06__2021-305.npz",
+   "sha": "471342a62d2feba6",
+   "size": 65216,
+   "mtime_ns": 1792589588136521071,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_07__2019-049.npz",
+   "sha": "1ef025fd3c85e031",
+   "size": 62661,
+   "mtime_ns": 1792589587674513657,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_07__2019-321.npz",
+   "sha": "59e7c2e354e6fa2e",
+   "size": 71627,
+   "mtime_ns": 1792589587974518471,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_07__2020-081.npz",
+   "sha": "033106d5d9c5c9d7",
+   "size": 56281,
+   "mtime_ns": 1792589588137521087,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_07__2020-265.npz",
+   "sha": "ef5d12bb0c7f406e",
+   "size": 64347,
+   "mtime_ns": 1792589587702514107,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_07__2020-353.npz",
+   "sha": "da27147b5faf2e4c",
+   "size": 58567,
+   "mtime_ns": 1792589587956518183,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_07__2021-305.npz",
+   "sha": "1fe1d94ccfc9b8ae",
+   "size": 72599,
+   "mtime_ns": 1792589588105520574,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2019-049.npz",
+   "sha": "5879b1b201f5c7bf",
+   "size": 73624,
+   "mtime_ns": 1792589587703514123,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2019-241.npz",
+   "sha": "1687641824216c30",
+   "size": 58499,
+   "mtime_ns": 1792589588884533074,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2019-321.npz",
+   "sha": "e2c5c8e83dc77611",
+   "size": 64410,
+   "mtime_ns": 1792589587955518166,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2020-081.npz",
+   "sha": "0860c8e68a011f3e",
+   "size": 60916,
+   "mtime_ns": 1792589588136521071,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2020-265.npz",
+   "sha": "ba1ba7f30d5d30d1",
+   "size": 54627,
+   "mtime_ns": 1792589587709514219,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2020-353.npz",
+   "sha": "c77d67d99fdf28cc",
+   "size": 64797,
+   "mtime_ns": 1792589587977518519,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2021-129.npz",
+   "sha": "074c52048ea650c5",
+   "size": 64193,
+   "mtime_ns": 1792589591261571217,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2021-225.npz",
+   "sha": "1f57f8d39db2268a",
+   "size": 58874,
+   "mtime_ns": 1792589591786579641,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_08__2021-305.npz",
+   "sha": "28df29de608cbf67",
+   "size": 64417,
+   "mtime_ns": 1792589588408525436,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_17__2019-049.npz",
+   "sha": "1dabbb7e52e5fc95",
+   "size": 80328,
+   "mtime_ns": 1792589589381541049,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_17__2020-081.npz",
+   "sha": "cdecdfe63a129d72",
+   "size": 57111,
+   "mtime_ns": 1792589589470542477,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_17__2020-265.npz",
+   "sha": "cbabf90d8d3c98c6",
+   "size": 62932,
+   "mtime_ns": 1792589589503543007,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_17__2020-353.npz",
+   "sha": "aba953138ef4d84b",
+   "size": 63059,
+   "mtime_ns": 1792589589647545317,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_17__2021-305.npz",
+   "sha": "2e0de13eb095c2d2",
+   "size": 64944,
+   "mtime_ns": 1792589589370540872,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_18__2020-081.npz",
+   "sha": "f74501f956d117e4",
+   "size": 49287,
+   "mtime_ns": 1792589589465542397,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_18__2020-353.npz",
+   "sha": "424acc7154f13dd0",
+   "size": 55586,
+   "mtime_ns": 1792589589427541787,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_18__2021-305.npz",
+   "sha": "dd757f2bbbe91d87",
+   "size": 59835,
+   "mtime_ns": 1792589589360540712,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_27__2019-049.npz",
+   "sha": "7d7532a85c4db3a2",
+   "size": 76690,
+   "mtime_ns": 1792589589451542172,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_27__2020-081.npz",
+   "sha": "855b9d5a1a5f8c93",
+   "size": 61662,
+   "mtime_ns": 1792589589751546986,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_28__2019-321.npz",
+   "sha": "152474bb8f78a2b5",
+   "size": 63230,
+   "mtime_ns": 1792589589554543825,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_28__2020-081.npz",
+   "sha": "f08073987d43afa5",
+   "size": 54895,
+   "mtime_ns": 1792589589601544579,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_28__2020-265.npz",
+   "sha": "2a006bf85a1612a7",
+   "size": 65417,
+   "mtime_ns": 1792589589818548061,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_28__2020-353.npz",
+   "sha": "180e5f1c5529acfc",
+   "size": 61760,
+   "mtime_ns": 1792589589978550629,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_28__2021-305.npz",
+   "sha": "d36ca818d2ee272d",
+   "size": 58313,
+   "mtime_ns": 1792589590585560369,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_38__2019-049.npz",
+   "sha": "4e2547b77d084a30",
+   "size": 63234,
+   "mtime_ns": 1792589590662561605,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_38__2020-081.npz",
+   "sha": "25e3950b101c25d7",
+   "size": 60335,
+   "mtime_ns": 1792589590660561573,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1213_38__2021-305.npz",
+   "sha": "b2f28fbf7a54f2e9",
+   "size": 62963,
+   "mtime_ns": 1792589591088568441,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_38__2020-265.npz",
+   "sha": "ce0c5a84ce9bbdba",
+   "size": 62067,
+   "mtime_ns": 1792589593597608702,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_52__2020-177.npz",
+   "sha": "353a2ac82e86f8bc",
+   "size": 55372,
+   "mtime_ns": 1792589594111616950,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_53__2021-225.npz",
+   "sha": "b367c6bd66133c01",
+   "size": 38508,
+   "mtime_ns": 1792589593517607418,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_55__2021-225.npz",
+   "sha": "bb86d75cd8020625",
+   "size": 46126,
+   "mtime_ns": 1792589593605608830,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_55__2022-169.npz",
+   "sha": "c9cba2e972217a0e",
+   "size": 62573,
+   "mtime_ns": 1792589593752611189,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_60__2021-225.npz",
+   "sha": "8872e583fe763299",
+   "size": 50273,
+   "mtime_ns": 1792589593590608590,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_61__2022-169.npz",
+   "sha": "b3c0fd4026c48d47",
+   "size": 65561,
+   "mtime_ns": 1792589593788611767,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_62__2021-225.npz",
+   "sha": "7bb04a0faaa8cfa8",
+   "size": 49254,
+   "mtime_ns": 1792589593605608830,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_63__2021-225.npz",
+   "sha": "8e9e10f723932d80",
+   "size": 43134,
+   "mtime_ns": 1792589593474606728,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_64__2022-169.npz",
+   "sha": "6de43a0bd0a2fe80",
+   "size": 53033,
+   "mtime_ns": 1792589593783611687,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_66__2020-265.npz",
+   "sha": "f3ec8ee21c228ec9",
+   "size": 42292,
+   "mtime_ns": 1792589593601608766,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_67__2019-145.npz",
+   "sha": "8409bf50a69ebf0f",
+   "size": 52319,
+   "mtime_ns": 1792589595226634842,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_67__2019-241.npz",
+   "sha": "2889ee52b908f6a2",
+   "size": 69494,
+   "mtime_ns": 1792589594996631151,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_67__2020-265.npz",
+   "sha": "b92c5da9818c9a58",
+   "size": 43818,
+   "mtime_ns": 1792589593604608814,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_67__2022-169.npz",
+   "sha": "52055c485f17e4a0",
+   "size": 41551,
+   "mtime_ns": 1792589593807612072,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_68__2020-177.npz",
+   "sha": "6da730c5487821d4",
+   "size": 61812,
+   "mtime_ns": 1792589594141617431,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_68__2020-265.npz",
+   "sha": "1bbb43b2dc506028",
+   "size": 64941,
+   "mtime_ns": 1792589593610608911,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_70__2020-177.npz",
+   "sha": "10981b7a0a07cb82",
+   "size": 50990,
+   "mtime_ns": 1792589595030631697,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_71__2019-241.npz",
+   "sha": "b9ef6636743fad55",
+   "size": 67926,
+   "mtime_ns": 1792589595258635356,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_71__2020-177.npz",
+   "sha": "fa1c22f990e8afd8",
+   "size": 44638,
+   "mtime_ns": 1792589595228634874,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_72__2019-241.npz",
+   "sha": "24e9a4ebc50b9edd",
+   "size": 73278,
+   "mtime_ns": 1792589595228634874,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_73__2022-169.npz",
+   "sha": "75ef5358e746ee5e",
+   "size": 36743,
+   "mtime_ns": 1792589595229634890,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_74__2019-145.npz",
+   "sha": "c8a994a91d212e1d",
+   "size": 57118,
+   "mtime_ns": 1792589595464638661,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_75__2019-145.npz",
+   "sha": "455dd19ee7df8fd3",
+   "size": 57032,
+   "mtime_ns": 1792589595256635324,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_75__2020-265.npz",
+   "sha": "65bdf8c979d5fb9b",
+   "size": 70717,
+   "mtime_ns": 1792589595466638694,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_76__2019-145.npz",
+   "sha": "f146a5c9af14b959",
+   "size": 43707,
+   "mtime_ns": 1792589595237635019,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_76__2020-177.npz",
+   "sha": "426fa8b81368f088",
+   "size": 48462,
+   "mtime_ns": 1792589595228634874,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_77__2019-145.npz",
+   "sha": "8a99320c9991777a",
+   "size": 43865,
+   "mtime_ns": 1792589595504639303,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_77__2019-241.npz",
+   "sha": "99dab165f1ab3d45",
+   "size": 65827,
+   "mtime_ns": 1792589595660641807,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_77__2020-265.npz",
+   "sha": "5df590f93a23d277",
+   "size": 35663,
+   "mtime_ns": 1792589595469638742,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_77__2021-225.npz",
+   "sha": "a54955186c7957f9",
+   "size": 47195,
+   "mtime_ns": 1792589595732642962,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_78__2019-145.npz",
+   "sha": "5e9d3131a6d5090c",
+   "size": 45911,
+   "mtime_ns": 1792589596270651595,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_78__2019-241.npz",
+   "sha": "78b279266fa8bd5f",
+   "size": 64451,
+   "mtime_ns": 1792589596277651707,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_78__2019-321.npz",
+   "sha": "7d110ba532bd4f6d",
+   "size": 59878,
+   "mtime_ns": 1792589599093696895,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_78__2022-169.npz",
+   "sha": "f04d152b2c00f793",
+   "size": 41892,
+   "mtime_ns": 1792589596737659089,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_80__2019-241.npz",
+   "sha": "41f85aa84215e028",
+   "size": 73458,
+   "mtime_ns": 1792589596654657757,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_82__2021-129.npz",
+   "sha": "f2d1221284fe9d57",
+   "size": 61933,
+   "mtime_ns": 1792589599215698853,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_82__2021-225.npz",
+   "sha": "d60868485b91315b",
+   "size": 53360,
+   "mtime_ns": 1792589596361653055,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_83__2019-241.npz",
+   "sha": "a463555c1dce042a",
+   "size": 73646,
+   "mtime_ns": 1792589596686658271,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_84__2020-177.npz",
+   "sha": "ac39d0db5c1fef9b",
+   "size": 50997,
+   "mtime_ns": 1792589596678658142,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_85__2020-177.npz",
+   "sha": "90cb66cf690aac6f",
+   "size": 64219,
+   "mtime_ns": 1792589596683658222,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_85__2022-169.npz",
+   "sha": "e474febb1ae5cd38",
+   "size": 43686,
+   "mtime_ns": 1792589596718658784,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_86__2020-177.npz",
+   "sha": "b939cdf106161b56",
+   "size": 47433,
+   "mtime_ns": 1792589596680658174,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_86__2020-265.npz",
+   "sha": "d9574fb12ecd0a15",
+   "size": 55473,
+   "mtime_ns": 1792589596804660164,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_87__2019-145.npz",
+   "sha": "4860b5518343b90e",
+   "size": 55572,
+   "mtime_ns": 1792589596868661191,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_87__2019-241.npz",
+   "sha": "a1aa3701d7b62cce",
+   "size": 51785,
+   "mtime_ns": 1792589596884661448,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_87__2020-265.npz",
+   "sha": "6ecfe2c4642c2182",
+   "size": 35053,
+   "mtime_ns": 1792589596822660453,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1309_88__2021-225.npz",
+   "sha": "d6d8dfb6bbde136d",
+   "size": 60900,
+   "mtime_ns": 1792589597243667209,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_01__2019-241.npz",
+   "sha": "439f5f1a124557a9",
+   "size": 60562,
+   "mtime_ns": 1792589600866725347,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_04__2020-177.npz",
+   "sha": "cb0c0e58b0137056",
+   "size": 57081,
+   "mtime_ns": 1792589600668722169,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_06__2019-145.npz",
+   "sha": "c8d365d295e877df",
+   "size": 62536,
+   "mtime_ns": 1792589600644721784,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_07__2019-241.npz",
+   "sha": "617ee50a596e7bf2",
+   "size": 55802,
+   "mtime_ns": 1792589600655721961,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_08__2019-145.npz",
+   "sha": "af3303f966fa2397",
+   "size": 66300,
+   "mtime_ns": 1792589600860725250,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_10__2020-177.npz",
+   "sha": "e3f52342ab707595",
+   "size": 35735,
+   "mtime_ns": 1792589600850725090,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_11__2021-129.npz",
+   "sha": "9960d4aa04c6c37f",
+   "size": 58293,
+   "mtime_ns": 1792589600867725363,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_11__2021-225.npz",
+   "sha": "35849097bc738e0d",
+   "size": 45003,
+   "mtime_ns": 1792589600784724031,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_11__2022-169.npz",
+   "sha": "e2fdc5d8f32fcbb1",
+   "size": 34933,
+   "mtime_ns": 1792589600856725186,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_14__2022-169.npz",
+   "sha": "732a4b21473aa6a9",
+   "size": 54708,
+   "mtime_ns": 1792589600850725090,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_15__2022-169.npz",
+   "sha": "0c18591085526b62",
+   "size": 47530,
+   "mtime_ns": 1792589600850725090,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_16__2022-169.npz",
+   "sha": "f401b0ba79a536f7",
+   "size": 45980,
+   "mtime_ns": 1792589600801724304,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_18__2020-265.npz",
+   "sha": "58de7327495a7eef",
+   "size": 56092,
+   "mtime_ns": 1792589601412734108,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_22__2021-225.npz",
+   "sha": "8502d9001e1bec6b",
+   "size": 49413,
+   "mtime_ns": 1792589600812724480,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_23__2020-177.npz",
+   "sha": "e9c3067ac3033192",
+   "size": 40794,
+   "mtime_ns": 1792589600797724239,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_23__2021-129.npz",
+   "sha": "90cbed42d53be81d",
+   "size": 58472,
+   "mtime_ns": 1792589600865725331,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_25__2020-177.npz",
+   "sha": "e8c7b01585b00051",
+   "size": 67340,
+   "mtime_ns": 1792589601892741811,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_27__2021-129.npz",
+   "sha": "061e98762d1ab346",
+   "size": 40646,
+   "mtime_ns": 1792589601891741795,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_28__2020-265.npz",
+   "sha": "acfdd9ae584c0373",
+   "size": 64096,
+   "mtime_ns": 1792589602265747796,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_32__2020-177.npz",
+   "sha": "e69593a3bd82cce1",
+   "size": 73199,
+   "mtime_ns": 1792589602271747893,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_33__2021-129.npz",
+   "sha": "d904f72a6f81fb89",
+   "size": 70109,
+   "mtime_ns": 1792589602479751230,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_36__2020-265.npz",
+   "sha": "c5c85d87a64bcb61",
+   "size": 66188,
+   "mtime_ns": 1792589603020759912,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_36__2021-129.npz",
+   "sha": "31df88c35a38d588",
+   "size": 50900,
+   "mtime_ns": 1792589602649753958,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_37__2021-129.npz",
+   "sha": "7d25e9ec556e78f0",
+   "size": 35380,
+   "mtime_ns": 1792589602900757986,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_38__2022-169.npz",
+   "sha": "d5ca1a7317189174",
+   "size": 54866,
+   "mtime_ns": 1792589602773755948,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_40__2021-225.npz",
+   "sha": "f66a44075b89cfc3",
+   "size": 56248,
+   "mtime_ns": 1792589602418750252,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_41__2021-225.npz",
+   "sha": "afe176689e0ca755",
+   "size": 51056,
+   "mtime_ns": 1792589602603753220,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_41__2022-169.npz",
+   "sha": "fe7865bf5f88eb39",
+   "size": 51645,
+   "mtime_ns": 1792589602602753204,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_44__2020-177.npz",
+   "sha": "ba44bba42f60bbe3",
+   "size": 58838,
+   "mtime_ns": 1792589602276747973,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_48__2020-265.npz",
+   "sha": "7af054e79148b48e",
+   "size": 62468,
+   "mtime_ns": 1792589602617753445,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_48__2021-225.npz",
+   "sha": "c59fa0937271933c",
+   "size": 34941,
+   "mtime_ns": 1792589602266747812,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_50__2019-145.npz",
+   "sha": "bbb0a8c1df5c1d1a",
+   "size": 43555,
+   "mtime_ns": 1792589602899757970,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_51__2019-145.npz",
+   "sha": "2412e51da97d7f1e",
+   "size": 57980,
+   "mtime_ns": 1792589603292764277,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_54__2020-177.npz",
+   "sha": "724fc93a7ae17bb8",
+   "size": 61666,
+   "mtime_ns": 1792589603284764148,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_54__2021-129.npz",
+   "sha": "b9498676d4a00e0f",
+   "size": 62080,
+   "mtime_ns": 1792589603810772589,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_61__2019-145.npz",
+   "sha": "8bfa87382adebf0b",
+   "size": 43844,
+   "mtime_ns": 1792589603762771819,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_67__2019-241.npz",
+   "sha": "761baf7a70fd851f",
+   "size": 45988,
+   "mtime_ns": 1792589603766771883,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_67__2021-225.npz",
+   "sha": "5d6328ba9aab691d",
+   "size": 49167,
+   "mtime_ns": 1792589603768771915,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_68__2020-265.npz",
+   "sha": "91ba009de616ffb9",
+   "size": 61788,
+   "mtime_ns": 1792589604099777227,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_72__2019-241.npz",
+   "sha": "7ccc800318275bc7",
+   "size": 66158,
+   "mtime_ns": 1792589604106777339,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_73__2021-225.npz",
+   "sha": "4f1d4200a96b7e8d",
+   "size": 56530,
+   "mtime_ns": 1792589604096777178,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_74__2019-241.npz",
+   "sha": "706edffbad83a674",
+   "size": 68384,
+   "mtime_ns": 1792589604498783629,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_74__2020-265.npz",
+   "sha": "c313677725e8d148",
+   "size": 65532,
+   "mtime_ns": 1792589604479783324,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_76__2019-145.npz",
+   "sha": "5f3d40a2b555eddf",
+   "size": 69029,
+   "mtime_ns": 1792589604102777275,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_76__2020-265.npz",
+   "sha": "9e090f3ee95acd03",
+   "size": 69810,
+   "mtime_ns": 1792589604630785748,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_76__2021-225.npz",
+   "sha": "17afcd86f774dfc9",
+   "size": 74228,
+   "mtime_ns": 1792589604644785972,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_78__2020-265.npz",
+   "sha": "7fff47cd466cda8a",
+   "size": 52458,
+   "mtime_ns": 1792589604752787705,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_80__2019-145.npz",
+   "sha": "2c9a501092ee0c6a",
+   "size": 36697,
+   "mtime_ns": 1792589605089793113,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_80__2019-241.npz",
+   "sha": "80651bea979bb82e",
+   "size": 42357,
+   "mtime_ns": 1792589604720787192,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_80__2020-177.npz",
+   "sha": "8e03ba1c5b0fac5b",
+   "size": 41837,
+   "mtime_ns": 1792589604764787898,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_81__2022-169.npz",
+   "sha": "c2ad44f58d3b06ab",
+   "size": 44925,
+   "mtime_ns": 1792589605334797045,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_84__2019-145.npz",
+   "sha": "434cf556ca79ea20",
+   "size": 58563,
+   "mtime_ns": 1792589605143793980,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_84__2022-169.npz",
+   "sha": "cb599033998a49fa",
+   "size": 51415,
+   "mtime_ns": 1792589605215795135,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_85__2019-241.npz",
+   "sha": "b927d0abab75c6de",
+   "size": 76083,
+   "mtime_ns": 1792589605316796756,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_86__2021-129.npz",
+   "sha": "7f677880f194f68b",
+   "size": 68389,
+   "mtime_ns": 1792589605506799805,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1310_87__2019-241.npz",
+   "sha": "49ef741fa1928499",
+   "size": 54503,
+   "mtime_ns": 1792589605341797157,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_00__2020-177.npz",
+   "sha": "fb55ca7f52b1ecad",
+   "size": 47742,
+   "mtime_ns": 1792589608315844881,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_00__2020-265.npz",
+   "sha": "56f3accdbd42de01",
+   "size": 44171,
+   "mtime_ns": 1792589607828837066,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_00__2021-129.npz",
+   "sha": "882cc17135aa5123",
+   "size": 53646,
+   "mtime_ns": 1792589608707851171,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_01__2020-265.npz",
+   "sha": "d3024a3b67ee4004",
+   "size": 66811,
+   "mtime_ns": 1792589607838837227,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_02__2019-145.npz",
+   "sha": "d97e8164b955abac",
+   "size": 53411,
+   "mtime_ns": 1792589608426846662,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_02__2021-225.npz",
+   "sha": "65e2650d862809ec",
+   "size": 64572,
+   "mtime_ns": 1792589608282844352,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_06__2020-177.npz",
+   "sha": "4fd279cdaf4a3622",
+   "size": 72027,
+   "mtime_ns": 1792589608287844432,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_07__2019-145.npz",
+   "sha": "578a7d0f3655a88d",
+   "size": 64574,
+   "mtime_ns": 1792589608427846678,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_08__2019-241.npz",
+   "sha": "f19f5b180c99caac",
+   "size": 51293,
+   "mtime_ns": 1792589608629849920,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_10__2019-321.npz",
+   "sha": "697270d8c5189fb1",
+   "size": 78917,
+   "mtime_ns": 1792589609248859853,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_10__2020-177.npz",
+   "sha": "07a181f41eb4bf3f",
+   "size": 53346,
+   "mtime_ns": 1792589608274844223,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_12__2019-321.npz",
+   "sha": "bba1d987e1165766",
+   "size": 66976,
+   "mtime_ns": 1792589609193858970,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_12__2020-177.npz",
+   "sha": "66018873c6ad90c0",
+   "size": 45329,
+   "mtime_ns": 1792589608282844352,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_13__2019-321.npz",
+   "sha": "5bb4468f8277c791",
+   "size": 68399,
+   "mtime_ns": 1792589609192858954,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_13__2020-177.npz",
+   "sha": "e3c22975c9bc6972",
+   "size": 54923,
+   "mtime_ns": 1792589608283844368,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_14__2019-145.npz",
+   "sha": "c123d271e507fa15",
+   "size": 41573,
+   "mtime_ns": 1792589608505847930,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_14__2022-169.npz",
+   "sha": "03b16a7f90ae33b8",
+   "size": 41940,
+   "mtime_ns": 1792589611392894258,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_15__2021-305.npz",
+   "sha": "9d91d96f28ae88bb",
+   "size": 87617,
+   "mtime_ns": 1792589611838901415,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_16__2019-145.npz",
+   "sha": "21a6008b10df966a",
+   "size": 57350,
+   "mtime_ns": 1792589609533864426,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_16__2020-177.npz",
+   "sha": "81b493739e260b63",
+   "size": 52317,
+   "mtime_ns": 1792589609683866834,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_18__2019-145.npz",
+   "sha": "69dd5db764f9e597",
+   "size": 67633,
+   "mtime_ns": 1792589609561864876,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_18__2019-241.npz",
+   "sha": "dcabaad72ba69621",
+   "size": 57637,
+   "mtime_ns": 1792589609695867026,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_20__2020-081.npz",
+   "sha": "752160b560d8f5b2",
+   "size": 63591,
+   "mtime_ns": 1792589612227907658,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_21__2019-145.npz",
+   "sha": "508ce953bd27244a",
+   "size": 58215,
+   "mtime_ns": 1792589609620865822,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_21__2019-321.npz",
+   "sha": "ee282d86084beb0e",
+   "size": 74762,
+   "mtime_ns": 1792589609691866962,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_21__2020-081.npz",
+   "sha": "fc0acc571ab3cf46",
+   "size": 68029,
+   "mtime_ns": 1792589612368909920,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_21__2020-265.npz",
+   "sha": "082f9143e1eb32de",
+   "size": 53038,
+   "mtime_ns": 1792589609851869529,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_22__2019-321.npz",
+   "sha": "902abe65d4ff9d15",
+   "size": 73817,
+   "mtime_ns": 1792589609605865582,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_22__2020-081.npz",
+   "sha": "f19552c5cc3078bf",
+   "size": 64571,
+   "mtime_ns": 1792589612386910209,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_22__2020-177.npz",
+   "sha": "370fcdf8640374be",
+   "size": 54636,
+   "mtime_ns": 1792589610476879559,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_22__2021-305.npz",
+   "sha": "59cf658e7b5b436e",
+   "size": 81738,
+   "mtime_ns": 1792589611830901287,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_23__2021-225.npz",
+   "sha": "cbf5c326bc8a586e",
+   "size": 54648,
+   "mtime_ns": 1792589610714883378,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_24__2021-225.npz",
+   "sha": "a3a1c91c23618a96",
+   "size": 50897,
+   "mtime_ns": 1792589610708883282,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_26__2021-305.npz",
+   "sha": "ac2e75d56a196373",
+   "size": 69189,
+   "mtime_ns": 1792589611808900934,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_26__2022-169.npz",
+   "sha": "6506a94502465df3",
+   "size": 48568,
+   "mtime_ns": 1792589611379894049,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_27__2019-241.npz",
+   "sha": "969d1f9592fbe5ec",
+   "size": 69523,
+   "mtime_ns": 1792589610972887518,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_30__2020-353.npz",
+   "sha": "45c78f2a4718c241",
+   "size": 72915,
+   "mtime_ns": 1792589613723931664,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_31__2019-321.npz",
+   "sha": "ad43e7d396705862",
+   "size": 73265,
+   "mtime_ns": 1792589611373893953,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_32__2020-081.npz",
+   "sha": "0913013b044dff2a",
+   "size": 66838,
+   "mtime_ns": 1792589612512912231,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_32__2022-169.npz",
+   "sha": "d45b7fa56ffc5219",
+   "size": 49645,
+   "mtime_ns": 1792589611537896585,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_33__2020-081.npz",
+   "sha": "df3261589a308267",
+   "size": 51213,
+   "mtime_ns": 1792589612324909214,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_33__2021-225.npz",
+   "sha": "4b99f4ee082bdea2",
+   "size": 46725,
+   "mtime_ns": 1792589612137906213,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_41__2019-145.npz",
+   "sha": "7e47d0ee7f33e616",
+   "size": 45247,
+   "mtime_ns": 1792589612119905924,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_41__2021-225.npz",
+   "sha": "0ef77d3cf4f06d35",
+   "size": 50952,
+   "mtime_ns": 1792589612569913146,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_42__2019-145.npz",
+   "sha": "1c225fb094e214c5",
+   "size": 57752,
+   "mtime_ns": 1792589612193907112,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_42__2020-265.npz",
+   "sha": "9dcf97ca43bf4291",
+   "size": 54406,
+   "mtime_ns": 1792589612854917719,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_42__2022-169.npz",
+   "sha": "dc15b01494d5ab47",
+   "size": 60579,
+   "mtime_ns": 1792589612994919966,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_43__2022-169.npz",
+   "sha": "9d94d6b0a956a02a",
+   "size": 55966,
+   "mtime_ns": 1792589613229923737,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_44__2021-225.npz",
+   "sha": "aa36b3897ba775cc",
+   "size": 41967,
+   "mtime_ns": 1792589612992919934,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_50__2021-129.npz",
+   "sha": "001de67c5f596623",
+   "size": 59421,
+   "mtime_ns": 1792589613574929273,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_50__2021-225.npz",
+   "sha": "cdb91c15f186640e",
+   "size": 53861,
+   "mtime_ns": 1792589613631930188,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_51__2020-265.npz",
+   "sha": "00bf2998616b7170",
+   "size": 60346,
+   "mtime_ns": 1792589613663930701,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_51__2021-129.npz",
+   "sha": "b209b5e77c3ce7d0",
+   "size": 54276,
+   "mtime_ns": 1792589613691931151,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_52__2019-321.npz",
+   "sha": "c745fccb14e73545",
+   "size": 75662,
+   "mtime_ns": 1792589613888934312,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_52__2021-129.npz",
+   "sha": "758a392a04ab6269",
+   "size": 56671,
+   "mtime_ns": 1792589613873934071,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_60__2020-265.npz",
+   "sha": "92965ab16b218c38",
+   "size": 50131,
+   "mtime_ns": 1792589613883934232,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_61__2020-353.npz",
+   "sha": "de333b5b24eb976d",
+   "size": 47521,
+   "mtime_ns": 1792589614273940490,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_61__2021-129.npz",
+   "sha": "5ac6b7af6e1d1cb3",
+   "size": 60703,
+   "mtime_ns": 1792589613887934296,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_61__2021-305.npz",
+   "sha": "0202763322f48e03",
+   "size": 79133,
+   "mtime_ns": 1792589614238939929,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_62__2019-241.npz",
+   "sha": "81854b15e7133844",
+   "size": 48819,
+   "mtime_ns": 1792589614321941260,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_62__2020-353.npz",
+   "sha": "93a566827fe2aad8",
+   "size": 56214,
+   "mtime_ns": 1792589613993935997,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_62__2021-305.npz",
+   "sha": "8a2d7aea103bd543",
+   "size": 80478,
+   "mtime_ns": 1792589614321941260,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_63__2019-241.npz",
+   "sha": "c066916c6c2acce5",
+   "size": 65748,
+   "mtime_ns": 1792589614245940041,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_63__2020-265.npz",
+   "sha": "2d84c3ee92bb2a47",
+   "size": 60284,
+   "mtime_ns": 1792589614686947118,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_70__2019-241.npz",
+   "sha": "cdeeb270e10d28e4",
+   "size": 46471,
+   "mtime_ns": 1792589615178955013,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_70__2019-321.npz",
+   "sha": "e7a59efe0375dfb7",
+   "size": 64792,
+   "mtime_ns": 1792589615262956361,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_70__2021-305.npz",
+   "sha": "9e884e23e85b735c",
+   "size": 69203,
+   "mtime_ns": 1792589615304957035,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_71__2019-049.npz",
+   "sha": "ed6ea3d3358b4277",
+   "size": 79084,
+   "mtime_ns": 1792589617574993462,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_71__2020-353.npz",
+   "sha": "2099ff9f763cb25e",
+   "size": 52055,
+   "mtime_ns": 1792589615454959442,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_71__2021-129.npz",
+   "sha": "fe648e8412874b6a",
+   "size": 47626,
+   "mtime_ns": 1792589615292956842,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_72__2020-265.npz",
+   "sha": "4c0d51e7f4e99983",
+   "size": 54426,
+   "mtime_ns": 1792589615315957211,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_72__2020-353.npz",
+   "sha": "336bb80659ac410c",
+   "size": 47845,
+   "mtime_ns": 1792589615693963277,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_73__2020-081.npz",
+   "sha": "a7aaf27042d89df7",
+   "size": 79075,
+   "mtime_ns": 1792589615554961047,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_73__2020-353.npz",
+   "sha": "24017c3b4c42bf7c",
+   "size": 53691,
+   "mtime_ns": 1792589615474959763,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_74__2020-353.npz",
+   "sha": "76c4ec7504995713",
+   "size": 54622,
+   "mtime_ns": 1792589615860965957,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_80__2020-177.npz",
+   "sha": "6ac762fbabca0a37",
+   "size": 49601,
+   "mtime_ns": 1792589615696963326,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_80__2021-129.npz",
+   "sha": "d4b7d4eec241f321",
+   "size": 41018,
+   "mtime_ns": 1792589615765964433,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_80__2021-305.npz",
+   "sha": "509b45ecdacacfa4",
+   "size": 67768,
+   "mtime_ns": 1792589615620962106,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_80__2022-169.npz",
+   "sha": "ae10624826bd0ce8",
+   "size": 36438,
+   "mtime_ns": 1792589615828965444,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_81__2019-049.npz",
+   "sha": "a171ff6926f1a93c",
+   "size": 53440,
+   "mtime_ns": 1792589617576993494,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_81__2021-305.npz",
+   "sha": "a1859d9d3b8bfc59",
+   "size": 78044,
+   "mtime_ns": 1792589616426975040,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_81__2022-169.npz",
+   "sha": "6da1c7b6410fed97",
+   "size": 37390,
+   "mtime_ns": 1792589616216971670,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_82__2019-049.npz",
+   "sha": "a2d03e23db649353",
+   "size": 58099,
+   "mtime_ns": 1792589617578993527,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_82__2019-241.npz",
+   "sha": "57f0cfcb7360c7e1",
+   "size": 47074,
+   "mtime_ns": 1792589616520976548,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_82__2020-081.npz",
+   "sha": "d2732cfee3dbbe14",
+   "size": 60938,
+   "mtime_ns": 1792589616506976324,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_82__2022-169.npz",
+   "sha": "3209e876bf4870a1",
+   "size": 37543,
+   "mtime_ns": 1792589616215971654,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_83__2019-049.npz",
+   "sha": "0586a31462b82c28",
+   "size": 70257,
+   "mtime_ns": 1792589617493992162,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_83__2020-353.npz",
+   "sha": "a68d06f8edfac276",
+   "size": 57386,
+   "mtime_ns": 1792589616774980624,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_83__2021-225.npz",
+   "sha": "5fd05f9a3404c6e7",
+   "size": 63247,
+   "mtime_ns": 1792589617011984428,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_84__2019-049.npz",
+   "sha": "a8169b1c7026ccb9",
+   "size": 81628,
+   "mtime_ns": 1792589617582993591,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_84__2019-241.npz",
+   "sha": "9220f3d406decbe6",
+   "size": 56370,
+   "mtime_ns": 1792589616914982871,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_84__2020-081.npz",
+   "sha": "a06a1e72f74ae441",
+   "size": 64288,
+   "mtime_ns": 1792589617212987653,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1311_84__2021-129.npz",
+   "sha": "295b7916defe0199",
+   "size": 56951,
+   "mtime_ns": 1792589617180987140,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_00__2019-049.npz",
+   "sha": "209937916cafae21",
+   "size": 48003,
+   "mtime_ns": 1792589619845029890,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_00__2019-241.npz",
+   "sha": "e90631c5c9e8edcc",
+   "size": 57713,
+   "mtime_ns": 1792589619742028237,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_00__2020-177.npz",
+   "sha": "2f2cb2450cffe1e8",
+   "size": 50448,
+   "mtime_ns": 1792589619845029890,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_00__2020-353.npz",
+   "sha": "f0a66aeab1c93ed3",
+   "size": 51750,
+   "mtime_ns": 1792589620914047044,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_00__2021-305.npz",
+   "sha": "1872b1e67433dad2",
+   "size": 65882,
+   "mtime_ns": 1792589620937047414,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_01__2019-241.npz",
+   "sha": "460ff756c9476f4f",
+   "size": 40319,
+   "mtime_ns": 1792589619725027964,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_01__2020-081.npz",
+   "sha": "1a97c35eff6bae05",
+   "size": 46480,
+   "mtime_ns": 1792589620595041925,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_01__2020-265.npz",
+   "sha": "f9e9da27008e7897",
+   "size": 48668,
+   "mtime_ns": 1792589620595041925,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_01__2021-129.npz",
+   "sha": "4e973cd1a03ffedd",
+   "size": 46402,
+   "mtime_ns": 1792589620918047109,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_01__2021-305.npz",
+   "sha": "82ae2624e497fe9a",
+   "size": 51317,
+   "mtime_ns": 1792589620618042294,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_01__2022-169.npz",
+   "sha": "43dd9859c904fc9b",
+   "size": 37123,
+   "mtime_ns": 1792589621497056400,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_02__2019-241.npz",
+   "sha": "ca36b1327666afba",
+   "size": 46738,
+   "mtime_ns": 1792589619730028044,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_02__2020-081.npz",
+   "sha": "9438e1de068b21e4",
+   "size": 39665,
+   "mtime_ns": 1792589620588041813,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_02__2022-169.npz",
+   "sha": "513df5d523859ee1",
+   "size": 37352,
+   "mtime_ns": 1792589621497056400,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_03__2019-049.npz",
+   "sha": "5af6593bd7bdffbb",
+   "size": 53686,
+   "mtime_ns": 1792589619849029954,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_03__2019-241.npz",
+   "sha": "8a328e10a5a58dde",
+   "size": 49818,
+   "mtime_ns": 1792589619732028076,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_03__2020-177.npz",
+   "sha": "7deb75d4e34f0e46",
+   "size": 48648,
+   "mtime_ns": 1792589621305053319,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_03__2020-265.npz",
+   "sha": "0de17558f6a60f07",
+   "size": 47686,
+   "mtime_ns": 1792589621067049500,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_03__2020-353.npz",
+   "sha": "c1120469a9db37c4",
+   "size": 56100,
+   "mtime_ns": 1792589621563057459,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_03__2022-169.npz",
+   "sha": "08d283cb62a9f495",
+   "size": 42127,
+   "mtime_ns": 1792589621439055469,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_04__2020-081.npz",
+   "sha": "5fb731e6d2dbf05a",
+   "size": 58758,
+   "mtime_ns": 1792589621409054988,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_04__2020-177.npz",
+   "sha": "d5141da616db7b4a",
+   "size": 51283,
+   "mtime_ns": 1792589621133050559,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_04__2020-265.npz",
+   "sha": "199135a1f1222a1a",
+   "size": 56353,
+   "mtime_ns": 1792589621064049452,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_04__2022-169.npz",
+   "sha": "fd4af0cf0bfbebbd",
+   "size": 45404,
+   "mtime_ns": 1792589621496056384,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_10__2019-241.npz",
+   "sha": "1ddea40e348b3eab",
+   "size": 61578,
+   "mtime_ns": 1792589622259068628,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_10__2020-177.npz",
+   "sha": "d24c5f5f776c26bc",
+   "size": 52338,
+   "mtime_ns": 1792589622330069768,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_10__2020-265.npz",
+   "sha": "46ff1654059a4fd2",
+   "size": 61398,
+   "mtime_ns": 1792589622263068692,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_10__2021-129.npz",
+   "sha": "3597df24240909d0",
+   "size": 48489,
+   "mtime_ns": 1792589622450071693,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_11__2019-049.npz",
+   "sha": "6ca93cbf69217833",
+   "size": 45925,
+   "mtime_ns": 1792589622447071645,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_11__2019-321.npz",
+   "sha": "965b5304d97d2ba3",
+   "size": 55399,
+   "mtime_ns": 1792589624850110207,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_11__2021-129.npz",
+   "sha": "983454840244d3e9",
+   "size": 51316,
+   "mtime_ns": 1792589622446071629,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_11__2021-305.npz",
+   "sha": "f4c82ea2a88b1b86",
+   "size": 58284,
+   "mtime_ns": 1792589622867078385,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_11__2022-169.npz",
+   "sha": "94ca50afb4d1d2b6",
+   "size": 44247,
+   "mtime_ns": 1792589622865078353,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_12__2020-265.npz",
+   "sha": "4d6b97d248040430",
+   "size": 58007,
+   "mtime_ns": 1792589623299085318,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_12__2021-129.npz",
+   "sha": "3d7fe79eaf56acc3",
+   "size": 43071,
+   "mtime_ns": 1792589622867078385,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_12__2022-169.npz",
+   "sha": "e9d209caa581dc00",
+   "size": 35935,
+   "mtime_ns": 1792589622872078465,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_13__2019-241.npz",
+   "sha": "96d7d89adc5082dd",
+   "size": 41098,
+   "mtime_ns": 1792589623306085430,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_13__2020-265.npz",
+   "sha": "3a097fcce787e006",
+   "size": 51240,
+   "mtime_ns": 1792589623276084949,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_13__2022-169.npz",
+   "sha": "a06b946da2fcc8af",
+   "size": 41406,
+   "mtime_ns": 1792589623299085318,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_14__2020-265.npz",
+   "sha": "bf82da37bb881fd2",
+   "size": 60361,
+   "mtime_ns": 1792589623618090437,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_14__2022-169.npz",
+   "sha": "7a504ab1342ae29e",
+   "size": 47973,
+   "mtime_ns": 1792589623733092282,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_21__2019-321.npz",
+   "sha": "b7d68b2a2fa4b574",
+   "size": 57885,
+   "mtime_ns": 1792589625140114861,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_21__2020-081.npz",
+   "sha": "0cd6e575e7ea7ec5",
+   "size": 54220,
+   "mtime_ns": 1792589623768092844,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_22__2020-081.npz",
+   "sha": "385ddc398bf85c8f",
+   "size": 62461,
+   "mtime_ns": 1792589623753092603,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_23__2019-049.npz",
+   "sha": "02beffad50392968",
+   "size": 68287,
+   "mtime_ns": 1792589624146098910,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_23__2019-321.npz",
+   "sha": "a98501e56e1312c1",
+   "size": 50256,
+   "mtime_ns": 1792589625163115230,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_23__2020-265.npz",
+   "sha": "cd98ecd89d16cb69",
+   "size": 57511,
+   "mtime_ns": 1792589624312101574,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_23__2020-353.npz",
+   "sha": "4ab6f2f3913430a7",
+   "size": 51468,
+   "mtime_ns": 1792589624591106051,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_30__2020-081.npz",
+   "sha": "8c806c458b17f11e",
+   "size": 54212,
+   "mtime_ns": 1792589624525104992,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_30__2020-353.npz",
+   "sha": "00b5891d0937f808",
+   "size": 59182,
+   "mtime_ns": 1792589624587105987,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_32__2019-241.npz",
+   "sha": "1c4dbf887624f9e7",
+   "size": 68795,
+   "mtime_ns": 1792589624726108217,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_33__2020-353.npz",
+   "sha": "a2cc71ae769a8833",
+   "size": 45356,
+   "mtime_ns": 1792589624695107720,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_34__2020-353.npz",
+   "sha": "e60b56867f9783bd",
+   "size": 68017,
+   "mtime_ns": 1792589624722108153,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_40__2020-353.npz",
+   "sha": "fac80fd5062a857b",
+   "size": 71122,
+   "mtime_ns": 1792589624742108474,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_50__2020-353.npz",
+   "sha": "954f6ebd2fd826fe",
+   "size": 62214,
+   "mtime_ns": 1792589625185115583,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_51__2019-049.npz",
+   "sha": "9bba549c37abee04",
+   "size": 62037,
+   "mtime_ns": 1792589625447119787,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_52__2019-321.npz",
+   "sha": "44ca2ee92cbf9773",
+   "size": 68266,
+   "mtime_ns": 1792589625452119868,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_52__2020-177.npz",
+   "sha": "9af08d74dacc2404",
+   "size": 51463,
+   "mtime_ns": 1792589625399119017,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_60__2020-081.npz",
+   "sha": "8c75bdb4a0bf9141",
+   "size": 56779,
+   "mtime_ns": 1792589625457119948,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_60__2021-305.npz",
+   "sha": "f8101b59c246784e",
+   "size": 58028,
+   "mtime_ns": 1792589625818125741,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_61__2019-321.npz",
+   "sha": "6f0da8a1350e59ab",
+   "size": 59717,
+   "mtime_ns": 1792589625868126544,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_61__2020-081.npz",
+   "sha": "5018f4e46079762e",
+   "size": 52553,
+   "mtime_ns": 1792589625806125549,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_61__2021-129.npz",
+   "sha": "c645dce7a9898215",
+   "size": 61233,
+   "mtime_ns": 1792589626000128662,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_62__2019-321.npz",
+   "sha": "8579262404f5cc09",
+   "size": 66944,
+   "mtime_ns": 1792589626011128838,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_62__2021-129.npz",
+   "sha": "040f26b211893998",
+   "size": 58321,
+   "mtime_ns": 1792589626013128870,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_70__2019-321.npz",
+   "sha": "a73823a47f2d9ada",
+   "size": 56718,
+   "mtime_ns": 1792589626261132850,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_71__2021-129.npz",
+   "sha": "eee0528e4233e477",
+   "size": 61074,
+   "mtime_ns": 1792589626064129689,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_72__2019-049.npz",
+   "sha": "dcb5c4fc2789f79c",
+   "size": 70441,
+   "mtime_ns": 1792589626436135659,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_72__2021-129.npz",
+   "sha": "c4b06e58cd091191",
+   "size": 55116,
+   "mtime_ns": 1792589626649139077,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1312_80__2020-177.npz",
+   "sha": "f6bfe88423727664",
+   "size": 50923,
+   "mtime_ns": 1792589626660139253,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_10__2019-241.npz",
+   "sha": "fa530174d1e46478",
+   "size": 70132,
+   "mtime_ns": 1792589630339198292,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_10__2020-265.npz",
+   "sha": "045a95bf28e81574",
+   "size": 58913,
+   "mtime_ns": 1792589629498184796,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_10__2020-353.npz",
+   "sha": "f9e1d9dec9fc32dd",
+   "size": 68636,
+   "mtime_ns": 1792589629416183480,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_10__2021-129.npz",
+   "sha": "987b1e63e3886c18",
+   "size": 62236,
+   "mtime_ns": 1792589629498184796,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_10__2021-225.npz",
+   "sha": "ed53b75ea8c21d73",
+   "size": 51854,
+   "mtime_ns": 1792589629492184700,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_20__2019-049.npz",
+   "sha": "9551f37ebe9cb359",
+   "size": 51689,
+   "mtime_ns": 1792589629450184026,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_20__2019-321.npz",
+   "sha": "2ea4bffcbbd4a383",
+   "size": 51248,
+   "mtime_ns": 1792589630259197008,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_20__2020-081.npz",
+   "sha": "4d0fb3b9b1c43cb6",
+   "size": 52354,
+   "mtime_ns": 1792589629826190060,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_20__2020-265.npz",
+   "sha": "af33cfeae99d11c2",
+   "size": 51053,
+   "mtime_ns": 1792589629487184620,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_20__2020-353.npz",
+   "sha": "ca0512c3b205a8c3",
+   "size": 63851,
+   "mtime_ns": 1792589629433183753,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_20__2021-305.npz",
+   "sha": "4c4eefe3662045b2",
+   "size": 64908,
+   "mtime_ns": 1792589630339198292,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_21__2019-049.npz",
+   "sha": "fcc8cbf6cffe8a4e",
+   "size": 53379,
+   "mtime_ns": 1792589629494184732,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_21__2019-321.npz",
+   "sha": "ef6afbe3ab8df837",
+   "size": 54968,
+   "mtime_ns": 1792589629944191953,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_21__2020-353.npz",
+   "sha": "0bae4927156f4180",
+   "size": 68092,
+   "mtime_ns": 1792589629520185149,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_21__2021-225.npz",
+   "sha": "9c9d59c922077b1b",
+   "size": 53860,
+   "mtime_ns": 1792589629499184812,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_30__2019-049.npz",
+   "sha": "a5ea7027550b71af",
+   "size": 66816,
+   "mtime_ns": 1792589629496184764,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_30__2019-321.npz",
+   "sha": "0992d5afa13bc024",
+   "size": 66150,
+   "mtime_ns": 1792589630742204759,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_30__2020-081.npz",
+   "sha": "3d7e45eee75e897b",
+   "size": 61592,
+   "mtime_ns": 1792589630835206252,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_30__2020-265.npz",
+   "sha": "37b35dc4c1f3cda2",
+   "size": 60116,
+   "mtime_ns": 1792589631135211066,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_30__2021-225.npz",
+   "sha": "d6fb6e70b8af3176",
+   "size": 53980,
+   "mtime_ns": 1792589630747204840,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_30__2021-305.npz",
+   "sha": "3d23c04977bdfbb9",
+   "size": 78343,
+   "mtime_ns": 1792589630907207407,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_31__2019-049.npz",
+   "sha": "a9085e653027775b",
+   "size": 51675,
+   "mtime_ns": 1792589631196212045,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_31__2020-081.npz",
+   "sha": "78e6229f0cd123a5",
+   "size": 52241,
+   "mtime_ns": 1792589630907207407,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_31__2020-353.npz",
+   "sha": "7a29162e87e433e8",
+   "size": 82002,
+   "mtime_ns": 1792589630934207841,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_31__2021-305.npz",
+   "sha": "17339d8b974f968c",
+   "size": 73265,
+   "mtime_ns": 1792589631134211050,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_40__2019-049.npz",
+   "sha": "021365bb2fecfdc3",
+   "size": 77263,
+   "mtime_ns": 1792589630742204759,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_40__2020-353.npz",
+   "sha": "afdd61f27e3f9bad",
+   "size": 73199,
+   "mtime_ns": 1792589631084210248,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_50__2020-353.npz",
+   "sha": "d4cbc97e02f9b752",
+   "size": 84137,
+   "mtime_ns": 1792589631341214372,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_73__2019-321.npz",
+   "sha": "6000de30d57f8b1c",
+   "size": 93841,
+   "mtime_ns": 1792589631708220261,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_73__2020-081.npz",
+   "sha": "40469e4f10713075",
+   "size": 66426,
+   "mtime_ns": 1792589631717220406,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_73__2020-353.npz",
+   "sha": "85f1208760e653af",
+   "size": 82486,
+   "mtime_ns": 1792589632102226584,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_73__2021-305.npz",
+   "sha": "a4755ca094e9b712",
+   "size": 76219,
+   "mtime_ns": 1792589631730220615,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_74__2019-321.npz",
+   "sha": "d88b01b7bb0c4727",
+   "size": 76167,
+   "mtime_ns": 1792589632242228831,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_74__2020-081.npz",
+   "sha": "85d7e1d36b95e572",
+   "size": 57761,
+   "mtime_ns": 1792589632113226761,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_74__2020-353.npz",
+   "sha": "9b6c82e17929f357",
+   "size": 82790,
+   "mtime_ns": 1792589632182227868,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_74__2021-305.npz",
+   "sha": "69dc8680be13b180",
+   "size": 71394,
+   "mtime_ns": 1792589632302229794,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_83__2019-321.npz",
+   "sha": "ff75026b54763be5",
+   "size": 78609,
+   "mtime_ns": 1792589632269229264,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_83__2020-081.npz",
+   "sha": "5f6d298a6853db7d",
+   "size": 63487,
+   "mtime_ns": 1792589632295229681,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_83__2021-305.npz",
+   "sha": "599054b7c3056e53",
+   "size": 65537,
+   "mtime_ns": 1792589632356230660,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1313_84__2021-305.npz",
+   "sha": "8c22b55b77b7d68a",
+   "size": 68302,
+   "mtime_ns": 1792589632282229473,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1314_04__2021-305.npz",
+   "sha": "8424a5f22c45740f",
+   "size": 69979,
+   "mtime_ns": 1792589635428279959,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_30__2021-225.npz",
+   "sha": "1a60d0a128164404",
+   "size": 69394,
+   "mtime_ns": 1792589635605282799,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_41__2020-265.npz",
+   "sha": "50dd5536be2ad456",
+   "size": 46439,
+   "mtime_ns": 1792589635426279927,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_41__2021-225.npz",
+   "sha": "41bfb021f47a4542",
+   "size": 44390,
+   "mtime_ns": 1792589635591282575,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_50__2019-241.npz",
+   "sha": "facbe71223edbb35",
+   "size": 57640,
+   "mtime_ns": 1792589636162291738,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_50__2021-225.npz",
+   "sha": "9826277234ab4f10",
+   "size": 41541,
+   "mtime_ns": 1792589635594282623,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_51__2019-241.npz",
+   "sha": "3ecfc8d5eb406477",
+   "size": 67624,
+   "mtime_ns": 1792589636386295333,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_51__2020-177.npz",
+   "sha": "a122485cc47aa952",
+   "size": 49842,
+   "mtime_ns": 1792589636754301238,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_51__2020-265.npz",
+   "sha": "511ec235ff0d8cfe",
+   "size": 61311,
+   "mtime_ns": 1792589635516281371,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_51__2021-225.npz",
+   "sha": "ababf5ebefe9067c",
+   "size": 35469,
+   "mtime_ns": 1792589635583282446,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_52__2019-321.npz",
+   "sha": "52515495390d5e70",
+   "size": 54574,
+   "mtime_ns": 1792589636661299746,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_52__2020-265.npz",
+   "sha": "52f87899d7675db3",
+   "size": 57051,
+   "mtime_ns": 1792589635438280119,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_52__2021-225.npz",
+   "sha": "439d40b944f96cd8",
+   "size": 41361,
+   "mtime_ns": 1792589635586282494,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_52__2022-169.npz",
+   "sha": "3389546d28b7d1bb",
+   "size": 56721,
+   "mtime_ns": 1792589636318294241,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_60__2019-241.npz",
+   "sha": "94a183855474c421",
+   "size": 51646,
+   "mtime_ns": 1792589636317294225,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_61__2019-145.npz",
+   "sha": "cb7962f9076263c2",
+   "size": 67656,
+   "mtime_ns": 1792589636610298927,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_61__2019-241.npz",
+   "sha": "04aaa7d8e247c17a",
+   "size": 55064,
+   "mtime_ns": 1792589636873303148,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_61__2020-265.npz",
+   "sha": "262a9046dedca2ce",
+   "size": 62944,
+   "mtime_ns": 1792589636951304400,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_62__2020-265.npz",
+   "sha": "19ff90f484e33b31",
+   "size": 54140,
+   "mtime_ns": 1792589636846302715,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_62__2021-225.npz",
+   "sha": "f74d3b548ce80c7e",
+   "size": 57327,
+   "mtime_ns": 1792589636969304688,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_63__2019-321.npz",
+   "sha": "ec7bae3590e76c7a",
+   "size": 74867,
+   "mtime_ns": 1792589636952304416,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_70__2019-145.npz",
+   "sha": "c378d91c48f490c0",
+   "size": 45510,
+   "mtime_ns": 1792589637056306085,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_70__2019-241.npz",
+   "sha": "3fc91fad9fb75fea",
+   "size": 48726,
+   "mtime_ns": 1792589637103306839,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_70__2021-225.npz",
+   "sha": "c0b91b0892053488",
+   "size": 47553,
+   "mtime_ns": 1792589636963304592,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_71__2019-145.npz",
+   "sha": "d9603f6f2109fe2c",
+   "size": 56635,
+   "mtime_ns": 1792589637292309872,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_71__2019-241.npz",
+   "sha": "cc7b79c89f12138f",
+   "size": 56626,
+   "mtime_ns": 1792589637488313017,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_71__2021-225.npz",
+   "sha": "8cdeb3cea8324cb1",
+   "size": 38418,
+   "mtime_ns": 1792589637817318297,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_72__2019-145.npz",
+   "sha": "67514acab6dcb883",
+   "size": 57271,
+   "mtime_ns": 1792589637820318345,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_80__2019-145.npz",
+   "sha": "7c42744e203fb884",
+   "size": 44622,
+   "mtime_ns": 1792589637945320351,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_80__2020-177.npz",
+   "sha": "646677ca729707e9",
+   "size": 46381,
+   "mtime_ns": 1792589637983320961,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1409_82__2019-321.npz",
+   "sha": "d5ad46f42eb3166c",
+   "size": 68174,
+   "mtime_ns": 1792589637947320383,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_40__2020-265.npz",
+   "sha": "04dd90a1b3e708ec",
+   "size": 46351,
+   "mtime_ns": 1792589641062370372,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_50__2020-265.npz",
+   "sha": "ce5204da68626ab5",
+   "size": 48939,
+   "mtime_ns": 1792589641059370324,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_60__2020-265.npz",
+   "sha": "cb444bcb1a79d602",
+   "size": 44599,
+   "mtime_ns": 1792589641057370292,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_60__2022-169.npz",
+   "sha": "88e8d0bb3aaa0193",
+   "size": 56966,
+   "mtime_ns": 1792589641234373132,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_61__2020-265.npz",
+   "sha": "a8e14aa576946ba7",
+   "size": 42547,
+   "mtime_ns": 1792589641049370164,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_70__2019-241.npz",
+   "sha": "26ad88fb1ab008e7",
+   "size": 51123,
+   "mtime_ns": 1792589641257373501,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_70__2020-265.npz",
+   "sha": "1f8a46b6397f0fe0",
+   "size": 48294,
+   "mtime_ns": 1792589641060370340,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_70__2022-169.npz",
+   "sha": "2fae6f4656b2564f",
+   "size": 53471,
+   "mtime_ns": 1792589641248373357,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_71__2020-177.npz",
+   "sha": "6b2df8bee4e0dd30",
+   "size": 61120,
+   "mtime_ns": 1792589641078370629,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_71__2020-265.npz",
+   "sha": "d64e9f29f8f56ac5",
+   "size": 46371,
+   "mtime_ns": 1792589641067370452,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_71__2021-129.npz",
+   "sha": "f382c46833f74524",
+   "size": 52689,
+   "mtime_ns": 1792589641834382761,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_80__2019-241.npz",
+   "sha": "b136e4738a29f31d",
+   "size": 53942,
+   "mtime_ns": 1792589641217372860,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_80__2022-169.npz",
+   "sha": "3038f9c941c1ff80",
+   "size": 56022,
+   "mtime_ns": 1792589641244373293,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1410_81__2021-129.npz",
+   "sha": "7481cfb44a6e86bc",
+   "size": 54630,
+   "mtime_ns": 1792589641980385104,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_00__2019-241.npz",
+   "sha": "af92adab3e9a9829",
+   "size": 40521,
+   "mtime_ns": 1792589641785381975,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_00__2020-177.npz",
+   "sha": "01442f513eb4a8be",
+   "size": 51908,
+   "mtime_ns": 1792589642264389662,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_00__2020-265.npz",
+   "sha": "6c99bc8089bcec77",
+   "size": 56553,
+   "mtime_ns": 1792589644832430873,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_00__2022-169.npz",
+   "sha": "6c47f103b6ef300b",
+   "size": 53474,
+   "mtime_ns": 1792589644990433408,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_10__2019-145.npz",
+   "sha": "33504864b0893194",
+   "size": 44288,
+   "mtime_ns": 1792589645046434307,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_10__2019-241.npz",
+   "sha": "7ce4fd8b4847d42f",
+   "size": 48732,
+   "mtime_ns": 1792589642443392534,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_10__2020-265.npz",
+   "sha": "86fe74bda19752a6",
+   "size": 50140,
+   "mtime_ns": 1792589644851431178,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/raw_modis_aux/m1411_10__2022-169.npz",
+   "sha": "ce13e064c72c6de4",
+   "size": 48477,
+   "mtime_ns": 1792589644960432927,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_mod_b6/dump_cal_aquapseudo.npz",
+   "sha": "90a7bbc6189d0912",
+   "size": 793438638,
+   "mtime_ns": 1792613875552563957,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_mod_b6/dump_geo_aquadead.npz",
+   "sha": "9495f1fda473e592",
+   "size": 900765458,
+   "mtime_ns": 1792616744555981935,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_mod_b6/dump_geo_aquapseudo.npz",
+   "sha": "2c8ea9a0c6bf46cf",
+   "size": 799001126,
+   "mtime_ns": 1792617326600570850,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

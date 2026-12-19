@@ -1,0 +1,38 @@
+{
+ "output": "runs/ev3_mod/tileboot_geo_aquaprod.json",
+ "output_sha": "40c6f51f7771e351",
+ "script": "scripts/modis_tileboot.py",
+ "script_sha": "e5c01f10bc3f",
+ "argv": [
+  "scripts/modis_tileboot.py",
+  "ev3_mod",
+  "geo_aquaprod",
+  "--comp",
+  "feat,feat_tta,tta,evid,evid_rm_nofeat,rm,geom,dis"
+ ],
+ "started": "2026-10-23 22:19:28",
+ "finished": "2026-10-23 22:21:34",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "modis_aqua"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3_mod/dump_geo_aquaprod.npz",
+   "sha": "5e92b97c04d7d013",
+   "size": 198679134,
+   "mtime_ns": 1792616323018038734,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

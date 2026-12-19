@@ -1,0 +1,78 @@
+{
+ "output": "runs/ev3/ambiguity_test_primary.json",
+ "output_sha": "aee1d2eeae1db264",
+ "script": "scripts/ambiguity.py",
+ "script_sha": "43adf057141e",
+ "argv": [
+  "scripts/ambiguity.py",
+  "--run",
+  "ev3",
+  "--test",
+  "test_primary"
+ ],
+ "started": "2026-10-23 21:43:47",
+ "finished": "2026-10-23 21:44:24",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats.json",
+   "sha": "5b0a2f22f14731f6",
+   "size": 557,
+   "mtime_ns": 1791638032196381279,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_fit_p_S.npy",
+   "sha": "e07ff12c91319385",
+   "size": 615252096,
+   "mtime_ns": 1791637946569858438,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_fit_p_V.npy",
+   "sha": "486be464ece3149d",
+   "size": 615252096,
+   "mtime_ns": 1791637946210852054,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_fit_p_X.npy",
+   "sha": null,
+   "size": 22149070976,
+   "mtime_ns": 1791637945845845562,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_fit_p_df.csv",
+   "sha": "05cdb3deb6a366cd",
+   "size": 1602942,
+   "mtime_ns": 1791637946912864539,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/chips.csv",
+   "sha": "221e609324b1ab6e",
+   "size": 4502785,
+   "mtime_ns": 1791637911608236662,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

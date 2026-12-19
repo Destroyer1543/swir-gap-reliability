@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+# weights and per-pixel dumps: see the GitHub release
+runs/**/*.pt
+runs/**/*.joblib
+runs/**/*.npz
+# imagery and chip caches (rebuild from data/scene_index)
+data/raw*/
+data/manifest/cache_*.npy
+data/aux/
+queue/

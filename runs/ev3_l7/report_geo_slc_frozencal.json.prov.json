@@ -1,0 +1,54 @@
+{
+ "output": "runs/ev3_l7/report_geo_slc_frozencal.json",
+ "output_sha": "e9475668483441fd",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_l7",
+  "--test",
+  "geo_slc",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--out",
+  "report_geo_slc_frozencal"
+ ],
+ "started": "2026-10-24 02:50:40",
+ "finished": "2026-10-24 03:58:20",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "l7"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3_l7/dump_cal_primary.npz",
+   "sha": "ee6046c558b65192",
+   "size": 650455652,
+   "mtime_ns": 1792631925361574937,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_l7/dump_geo_slc.npz",
+   "sha": "a17449d09d3130c3",
+   "size": 1700708168,
+   "mtime_ns": 1792668130002567825,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

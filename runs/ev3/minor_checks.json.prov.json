@@ -1,0 +1,64 @@
+{
+ "output": "runs/ev3/minor_checks.json",
+ "output_sha": "4697358b0cb7a108",
+ "script": "scripts/minor_checks.py",
+ "script_sha": "c476b2d32510",
+ "argv": [
+  "scripts/minor_checks.py"
+ ],
+ "started": "2026-10-24 02:12:19",
+ "finished": "2026-10-24 02:15:55",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_MAIN_RUN": "ev3"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_cal_primary.npz",
+   "sha": "d83265aaf19d7bc0",
+   "size": 1638958414,
+   "mtime_ns": 1792604077490820952,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_test_drop_0-1-2-3-4-5-6.npz",
+   "sha": "36b4c05d70f6cf3d",
+   "size": 730168968,
+   "mtime_ns": 1792630068545790300,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_test_drop_0-1-2-3-4-5.npz",
+   "sha": "4da9db7ca8929c6f",
+   "size": 730168952,
+   "mtime_ns": 1792629868601580992,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+ "test": "geo_slcall",
+ "abstention": {
+  "entry_rate": 1.0,
+  "group_mean_rate": 1.0
+ },
+ "note": "all entries unsupported"
+}

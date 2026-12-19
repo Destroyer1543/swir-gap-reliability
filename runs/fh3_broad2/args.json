@@ -1,0 +1,17 @@
+{
+ "name": "fh3_broad2",
+ "point": "plong_broad",
+ "ens": "",
+ "variants": "const,geom,feat,dis,feat_rm,evid,evid_rm,feat_tta",
+ "iters": 4000,
+ "bs": 32,
+ "lr": 0.001,
+ "rank": 5,
+ "eval_every": 1000,
+ "seed": 0,
+ "workers": 6,
+ "evid_mode": "local",
+ "spec": "broad",
+ "real_mix": false,
+ "real_mask": null
+}

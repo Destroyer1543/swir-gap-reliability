@@ -1,0 +1,90 @@
+{
+ "output": "runs/ev3_tc_b/factorial_test_block2d.json",
+ "output_sha": "cc0d21524cccabc7",
+ "script": "scripts/factorial_contrasts.py",
+ "script_sha": "623416d57711",
+ "argv": [
+  "scripts/factorial_contrasts.py",
+  "test_block2d"
+ ],
+ "started": "2026-11-01 15:42:12",
+ "finished": "2026-11-01 15:47:35",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_tc_b/dump_cal_broad.npz",
+   "sha": "d256b9ba2be2cc59",
+   "size": 2618501584,
+   "mtime_ns": 1792664543095008930,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_tc_b/dump_cal_primary.npz",
+   "sha": "245d0a185676b315",
+   "size": 1119048772,
+   "mtime_ns": 1793513486899906320,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_tc_b/dump_test_block2d.npz",
+   "sha": "bbe356096ddb51ca",
+   "size": 2743606124,
+   "mtime_ns": 1792663443684010589,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_tc_p/dump_cal_broad.npz",
+   "sha": "50904995668f7a76",
+   "size": 2708623884,
+   "mtime_ns": 1793512432008495952,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_tc_p/dump_cal_primary.npz",
+   "sha": "d83265aaf19d7bc0",
+   "size": 1638958414,
+   "mtime_ns": 1792604077490820952,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_tc_p/dump_test_block2d.npz",
+   "sha": "c623a703c0893dfe",
+   "size": 4160182270,
+   "mtime_ns": 1792610446737738161,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

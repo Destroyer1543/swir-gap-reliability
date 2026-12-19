@@ -1,0 +1,15 @@
+{
+ "obs_vs_terra_b6": 0.032563469387132664,
+ "obs_vs_terra_b7_all": 0.024180095793984186,
+ "obs_vs_terra_b6_bias": 0.0005626763946598763,
+ "recon_vs_terra_b6_dead": 0.03181913495063782,
+ "recon_bias_dead": 0.0004458112525753677,
+ "obs_vs_terra_b6_ideal": 0.03257902502629354,
+ "obs_vs_terra_b6_noisy": 0.032551685115568454,
+ "share_working_ideal": 0.669324256987674,
+ "share_working_noisy": 0.33067574301232594,
+ "ratio_recon_to_obs_floor": 0.9771420413578853,
+ "spearman_chip_floor_vs_recon": 0.9964789134493564,
+ "n_chips": 808,
+ "n_groups": 390
+}

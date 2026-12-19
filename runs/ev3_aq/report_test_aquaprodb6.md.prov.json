@@ -1,0 +1,50 @@
+{
+ "output": "runs/ev3_aq/report_test_aquaprodb6.md",
+ "output_sha": "e8aa085127e0a0dc",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_aq",
+  "--test",
+  "test_aquaprodb6",
+  "--cal",
+  "cal_aquaprodb6",
+  "--main",
+  "evid_rm"
+ ],
+ "started": "2026-10-23 22:03:47",
+ "finished": "2026-10-23 22:13:52",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_aq/dump_cal_aquaprodb6.npz",
+   "sha": "f65a20258572cbf7",
+   "size": 82970798,
+   "mtime_ns": 1792608597539285171,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_aq/dump_test_aquaprodb6.npz",
+   "sha": "1ac1c56313ff68cb",
+   "size": 131067134,
+   "mtime_ns": 1792609083303965704,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

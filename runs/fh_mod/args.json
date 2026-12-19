@@ -1,0 +1,15 @@
+{
+ "name": "fh_mod",
+ "point": "pmod_s0",
+ "ens": "",
+ "variants": "const,geom,feat,evid,feat_rm,evid_rm,dis",
+ "iters": 4000,
+ "bs": 32,
+ "lr": 0.001,
+ "rank": 5,
+ "eval_every": 1000,
+ "seed": 0,
+ "workers": 6,
+ "evid_mode": "local",
+ "spec": "primary"
+}

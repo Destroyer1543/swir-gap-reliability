@@ -1,0 +1,38 @@
+{
+ "output": "runs/ev3_broad/effect_test_broad_evid_rm_vs_feat.json",
+ "output_sha": "6e1df8f2c18dedbc",
+ "script": "scripts/effect_size.py",
+ "script_sha": "c0b58ade2f3d",
+ "argv": [
+  "scripts/effect_size.py",
+  "ev3_broad",
+  "test_broad",
+  "--comp",
+  "feat",
+  "--nboot",
+  "500"
+ ],
+ "started": "2026-10-24 02:15:59",
+ "finished": "2026-10-24 02:17:58",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_broad/dump_test_broad.npz",
+   "sha": "9b66c550416bdb50",
+   "size": 3350351700,
+   "mtime_ns": 1792665780334930622,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

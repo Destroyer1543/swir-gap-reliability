@@ -1,0 +1,80 @@
+{
+ "output": "runs/ev3/downstream2_test_primary.json",
+ "output_sha": "a6c81371262cc308",
+ "script": "scripts/downstream2.py",
+ "script_sha": "28737ca09f88",
+ "argv": [
+  "scripts/downstream2.py",
+  "ev3",
+  "test_primary",
+  "cal_primary"
+ ],
+ "started": "2026-10-24 00:02:37",
+ "finished": "2026-10-24 00:07:40",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/cache_test_p_S.npy",
+   "sha": "a5a4a060d08fff64",
+   "size": 278986880,
+   "mtime_ns": 1791638085354326688,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_test_p_V.npy",
+   "sha": "afb51fe4eebbf2f0",
+   "size": 278986880,
+   "mtime_ns": 1791638085103322224,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_test_p_X.npy",
+   "sha": null,
+   "size": 10043523200,
+   "mtime_ns": 1791638084163305506,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_test_p_df.csv",
+   "sha": "de4817db96886f78",
+   "size": 727692,
+   "mtime_ns": 1791638085861335706,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/chips.csv",
+   "sha": "221e609324b1ab6e",
+   "size": 4502785,
+   "mtime_ns": 1791637911608236662,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3/dump_cal_primary.npz",
+   "sha": "d83265aaf19d7bc0",
+   "size": 1638958414,
+   "mtime_ns": 1792604077490820952,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

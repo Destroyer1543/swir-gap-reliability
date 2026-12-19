@@ -1,0 +1,43 @@
+{
+ "output": "runs/ev3/report_test_wholeband_abstain.json",
+ "output_sha": "b3d8565cf4aa4c04",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3",
+  "--test",
+  "test_wholeband",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--abstain",
+  "--out",
+  "report_test_wholeband_abstain"
+ ],
+ "started": "2026-10-24 02:10:19",
+ "finished": "2026-10-24 02:14:44",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_test_wholeband.npz",
+   "sha": "6f6b0dc7e39e78a9",
+   "size": 13434395376,
+   "mtime_ns": 1792629160383225643,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

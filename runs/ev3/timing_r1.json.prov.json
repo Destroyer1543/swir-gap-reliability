@@ -1,0 +1,47 @@
+{
+ "output": "runs/ev3/timing_r1.json",
+ "output_sha": "c65652613a8324bd",
+ "script": "scripts/timing.py",
+ "script_sha": "28d7b8c6feaa",
+ "argv": [
+  "scripts/timing.py",
+  "--heads",
+  "fh3_main,fh3_rm",
+  "--tag",
+  "r1"
+ ],
+ "started": "2026-10-22 20:14:14",
+ "finished": "2026-10-22 20:17:30",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "c3c194abdff2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "037244bae4fa",
+  "evirest/provenance.py": "9c80bcc5e8ce"
+ },
+ "env": {
+  "EVIREST_MAIN_RUN": "ev3"
+ },
+ "inputs": [
+  {
+   "path": "runs/fh3_main/head_evid.pt",
+   "sha": "8dee12eaf0cc8513"
+  },
+  {
+   "path": "runs/fh3_main/head_feat.pt",
+   "sha": "e8f56d22d250dd40"
+  },
+  {
+   "path": "runs/fh3_rm/head_evid_rm.pt",
+   "sha": "09222055873771be"
+  },
+  {
+   "path": "runs/fh3_rm/head_feat_rm.pt",
+   "sha": "e4449ae616decba3"
+  },
+  {
+   "path": "runs/plong_s0/best.pt",
+   "sha": "1640cefebd9a99f7"
+  }
+ ]
+}

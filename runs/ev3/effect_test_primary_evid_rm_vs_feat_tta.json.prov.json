@@ -1,0 +1,38 @@
+{
+ "output": "runs/ev3/effect_test_primary_evid_rm_vs_feat_tta.json",
+ "output_sha": "3a2ab7f59f430bf1",
+ "script": "scripts/effect_size.py",
+ "script_sha": "c0b58ade2f3d",
+ "argv": [
+  "scripts/effect_size.py",
+  "ev3",
+  "test_primary",
+  "--comp",
+  "feat_tta",
+  "--nboot",
+  "1000"
+ ],
+ "started": "2026-10-24 00:23:36",
+ "finished": "2026-10-24 00:25:42",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

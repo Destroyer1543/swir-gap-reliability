@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Reliability of Shortwave-Infrared Reconstruction Under Gap-Severity Shifts: Diagnostics, Training, and Calibration"
+authors:
+  - family-names: "Annamalai J K"
+    given-names: "Adithya"
+    affiliation: "Vellore Institute of Technology, Chennai"
+  - family-names: "Parvathy L"
+    given-names: "Rama"
+    affiliation: "Vellore Institute of Technology, Chennai"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Reliability of Shortwave-Infrared Reconstruction Under Gap-Severity Shifts: Diagnostics, Training, and Calibration"
+  authors:
+    - family-names: "Annamalai J K"
+      given-names: "Adithya"
+    - family-names: "Parvathy L"
+      given-names: "Rama"
+  journal: "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing"
+  status: submitted
+  year: 2026

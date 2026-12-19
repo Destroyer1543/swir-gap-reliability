@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3_mod_b6/confdetail_test_aquapseudo_calcal_aquapseudo_cutile_calboot.json",
+ "output_sha": "427e6ae2756efb30",
+ "script": "scripts/conformal_detail.py",
+ "script_sha": "12a7ba9cc580",
+ "argv": [
+  "scripts/conformal_detail.py",
+  "ev3_mod_b6",
+  "cal_aquapseudo",
+  "test_aquapseudo",
+  "--heads",
+  "feat,feat_tta,evid_rm",
+  "--groups",
+  "none",
+  "--cal_unit",
+  "cluster",
+  "--cal_boot"
+ ],
+ "started": "2026-10-23 23:44:54",
+ "finished": "2026-10-23 23:52:42",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_mod_b6/dump_cal_aquapseudo.npz",
+   "sha": "90a7bbc6189d0912",
+   "size": 793438638,
+   "mtime_ns": 1792613875552563957,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_mod_b6/dump_test_aquapseudo.npz",
+   "sha": "ea9e190802a23961",
+   "size": 1323895594,
+   "mtime_ns": 1792615908288206240,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

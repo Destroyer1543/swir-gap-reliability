@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3/report_test_stripes_w32.json",
+ "output_sha": "8e241816132f1e6f",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3",
+  "--test",
+  "test_stripes_w32",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--ref",
+  "feat"
+ ],
+ "started": "2026-10-23 22:32:08",
+ "finished": "2026-10-24 04:07:13",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_cal_primary.npz",
+   "sha": "d83265aaf19d7bc0",
+   "size": 1638958414,
+   "mtime_ns": 1792604077490820952,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_test_stripes_w32.npz",
+   "sha": "12e20c535ff72681",
+   "size": 4052849546,
+   "mtime_ns": 1792612588403239798,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

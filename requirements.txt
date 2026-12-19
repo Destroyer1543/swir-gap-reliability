@@ -1,0 +1,17 @@
+# Versions used for the paper (Python 3.12.3). Full record: docs/pip_freeze.txt
+torch==2.5.1            # CUDA 12.1 build was used: pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+numpy==2.4.3
+scipy==1.17.1
+scikit-learn==1.8.0
+scikit-image==0.26.0
+pandas==2.3.3
+joblib==1.5.3
+matplotlib==3.10.9
+# data download and GIS (only needed to rebuild the imagery and the split map)
+rasterio==1.5.0
+pystac-client==0.9.0
+planetary-computer==1.0.0
+geopandas==1.1.4
+shapely==2.1.2
+pyproj==3.7.2
+requests==2.34.2

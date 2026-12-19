@@ -1,0 +1,36 @@
+{
+ "output": "runs/ev3_aq/terra_exact_test.json",
+ "output_sha": "2345153a43b1c375",
+ "script": "scripts/terra_exact.py",
+ "script_sha": "94c4758d236c",
+ "argv": [
+  "scripts/terra_exact.py",
+  "ev3_aq",
+  "test"
+ ],
+ "started": "2026-11-01 11:06:20",
+ "finished": "2026-11-01 11:13:16",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "modis_aquax"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3_aq/dump_test_aquadead.npz",
+   "sha": "762abf6f4bd0bc13",
+   "size": 1511766690,
+   "mtime_ns": 1792609275340015724,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

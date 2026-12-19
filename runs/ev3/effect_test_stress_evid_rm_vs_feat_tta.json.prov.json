@@ -1,0 +1,38 @@
+{
+ "output": "runs/ev3/effect_test_stress_evid_rm_vs_feat_tta.json",
+ "output_sha": "c32c61f2a8e5cc99",
+ "script": "scripts/effect_size.py",
+ "script_sha": "c0b58ade2f3d",
+ "argv": [
+  "scripts/effect_size.py",
+  "ev3",
+  "test_stress",
+  "--comp",
+  "feat_tta",
+  "--nboot",
+  "1000"
+ ],
+ "started": "2026-10-24 00:27:16",
+ "finished": "2026-10-24 00:30:02",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_test_stress.npz",
+   "sha": "6cf79b5829529b56",
+   "size": 5275208974,
+   "mtime_ns": 1792608570195853122,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

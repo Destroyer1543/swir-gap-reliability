@@ -1,0 +1,45 @@
+{
+ "output": "runs/ev3_l7/report_test_slcall_abstain.json",
+ "output_sha": "2a50af0db09b51cb",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_l7",
+  "--test",
+  "test_slcall",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--abstain",
+  "--out",
+  "report_test_slcall_abstain"
+ ],
+ "started": "2026-10-24 02:50:00",
+ "finished": "2026-10-24 02:50:25",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "l7"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3_l7/dump_test_slcall.npz",
+   "sha": "75ea1090fa73ad8b",
+   "size": 1677437944,
+   "mtime_ns": 1792661094205489307,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

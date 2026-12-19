@@ -1,0 +1,17 @@
+{
+ "name": "pmod_b6",
+ "iters": 50000,
+ "bs": 32,
+ "lr": 0.0002,
+ "wd": 0.0001,
+ "delta": 0.1,
+ "seed": 0,
+ "eval_every": 5000,
+ "ch": "32,64,128,256",
+ "workers": 8,
+ "train_splits": "fit",
+ "ckpt_every": 1000,
+ "spec": "primary",
+ "real_mix": true,
+ "arch": "unet"
+}

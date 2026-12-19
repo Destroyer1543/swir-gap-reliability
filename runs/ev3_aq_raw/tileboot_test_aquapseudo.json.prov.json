@@ -1,0 +1,58 @@
+{
+ "output": "runs/ev3_aq_raw/tileboot_test_aquapseudo.json",
+ "output_sha": "39ea7dc3895cb852",
+ "script": "scripts/modis_tileboot.py",
+ "script_sha": "e5c01f10bc3f",
+ "argv": [
+  "scripts/modis_tileboot.py",
+  "ev3_aq_raw",
+  "test_aquapseudo",
+  "--comp",
+  "feat,feat_tta,evid,feat_rm,rm",
+  "--raw",
+  "--raw_spec",
+  "dev_aquapseudo"
+ ],
+ "started": "2026-10-23 21:51:46",
+ "finished": "2026-10-23 21:54:37",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "modis_aqua"
+ },
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats_modis.json",
+   "sha": "cad05ba76dffee86",
+   "size": 447,
+   "mtime_ns": 1792473228096970290,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_aq_raw/dump_test_aquapseudo.npz",
+   "sha": "8b399cfffb67af6f",
+   "size": 1281271164,
+   "mtime_ns": 1792678713768077648,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_aq_raw/raw_spec_dev_aquapseudo.json",
+   "sha": "48e5fd5df61947fc",
+   "size": 1146,
+   "mtime_ns": 1792771968791310883,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/fit_raw_spec.py",
+   "producer_sha": "927979a35a30"
+  }
+ ]
+}

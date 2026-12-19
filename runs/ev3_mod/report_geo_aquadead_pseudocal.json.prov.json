@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3_mod/report_geo_aquadead_pseudocal.json",
+ "output_sha": "42bd5586ee6ba59d",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_mod",
+  "--test",
+  "geo_aquadead",
+  "--cal",
+  "cal_aquapseudo",
+  "--main",
+  "evid_rm",
+  "--out",
+  "report_geo_aquadead_pseudocal"
+ ],
+ "started": "2026-10-23 23:21:53",
+ "finished": "2026-10-23 23:55:25",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_mod/dump_cal_aquapseudo.npz",
+   "sha": "705c04029f08ec80",
+   "size": 793438614,
+   "mtime_ns": 1792616184717761556,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_mod/dump_geo_aquadead.npz",
+   "sha": "7c1ae0926e84f647",
+   "size": 900765434,
+   "mtime_ns": 1792616457821257173,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

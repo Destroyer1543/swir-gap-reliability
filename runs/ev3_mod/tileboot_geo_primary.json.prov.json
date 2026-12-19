@@ -1,0 +1,36 @@
+{
+ "output": "runs/ev3_mod/tileboot_geo_primary.json",
+ "output_sha": "bf7192820a85463e",
+ "script": "scripts/modis_tileboot.py",
+ "script_sha": "e5c01f10bc3f",
+ "argv": [
+  "scripts/modis_tileboot.py",
+  "ev3_mod",
+  "geo_primary",
+  "--comp",
+  "feat,feat_tta,tta,evid,evid_rm_nofeat,rm,geom,dis"
+ ],
+ "started": "2026-10-23 23:20:13",
+ "finished": "2026-10-23 23:21:41",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_mod/dump_geo_primary.npz",
+   "sha": "5d7a234a0135e5a9",
+   "size": 282063762,
+   "mtime_ns": 1792616226305446446,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

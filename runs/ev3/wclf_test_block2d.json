@@ -1,0 +1,44 @@
+{
+ "run": "ev3",
+ "tag": "test_block2d",
+ "args": {
+  "run": "ev3",
+  "tag": "test_block2d",
+  "split": "test",
+  "spec": "stress",
+  "reps": 1,
+  "every": 6,
+  "family": "block2d",
+  "width": null,
+  "real_mask": null,
+  "workers": 16,
+  "max_items": 0
+ },
+ "n_entries": 4005150,
+ "n_dump_entries": 23609527,
+ "n_units": 397,
+ "unit": "group",
+ "mae": {
+  "wclf": 0.00973157756187408,
+  "reconstructor": 0.008351517906405266,
+  "local": 0.009178687356611929,
+  "ridge": 0.010510430664556224
+ },
+ "paired": {
+  "wclf_minus_reconstructor": {
+   "est": 0.001380059655468814,
+   "lo": 0.000976997674143117,
+   "hi": 0.0017640182880480461
+  },
+  "wclf_minus_local": {
+   "est": 0.0005528902052621514,
+   "lo": 0.00030827905694934884,
+   "hi": 0.0008073299837620979
+  },
+  "wclf_minus_ridge": {
+   "est": -0.0007788531026821435,
+   "lo": -0.0010579865593785883,
+   "hi": -0.0005058074264666334
+  }
+ }
+}

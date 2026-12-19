@@ -1,0 +1,60 @@
+{
+ "output": "runs/ev3_s1/sweep_drop.json",
+ "output_sha": "9c48a2be35bad0d9",
+ "script": "scripts/sweep_table.py",
+ "script_sha": "1f24f80bb1e1",
+ "argv": [
+  "scripts/sweep_table.py",
+  "--run",
+  "ev3_s1",
+  "--heads",
+  "feat,evid,evid_rm",
+  "--tags",
+  "test_drop_0-1-2,test_drop_3-4-5",
+  "--out",
+  "sweep_drop"
+ ],
+ "started": "2026-10-24 08:17:03",
+ "finished": "2026-10-24 08:18:21",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_s1/dump_cal_primary.npz",
+   "sha": "7b591d336d84baad",
+   "size": 1156185146,
+   "mtime_ns": 1792656087421430997,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_s1/dump_test_drop_0-1-2.npz",
+   "sha": "26c23f2d3757faf3",
+   "size": 730168800,
+   "mtime_ns": 1792691280833955903,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_s1/dump_test_drop_3-4-5.npz",
+   "sha": "7655992f8910892a",
+   "size": 730168800,
+   "mtime_ns": 1792685061632735497,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  }
+ ]
+}

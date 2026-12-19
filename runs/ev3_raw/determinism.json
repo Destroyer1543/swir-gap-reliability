@@ -1,0 +1,57 @@
+{
+ "run_a": "ev3",
+ "run_b": "ev3_raw",
+ "tags": [
+  "cal_primary",
+  "test_primary",
+  "test_stress",
+  "test_block2d"
+ ],
+ "n_matched": 74715078,
+ "n_only_a": 0,
+ "n_only_b": 0,
+ "max_abs_xhat": 0.0,
+ "max_abs_scale": {
+  "evid": 0.0,
+  "evid_rm": 0.0,
+  "feat": 0.0,
+  "feat_rm": 0.0,
+  "feat_tta": 0.0,
+  "rm": 0.0
+ },
+ "heads_compared": {
+  "cal_primary": [
+   "evid",
+   "evid_rm",
+   "feat",
+   "feat_rm",
+   "feat_tta",
+   "rm"
+  ],
+  "test_primary": [
+   "evid",
+   "evid_rm",
+   "feat",
+   "feat_rm",
+   "feat_tta",
+   "rm"
+  ],
+  "test_stress": [
+   "evid",
+   "evid_rm",
+   "feat",
+   "feat_rm",
+   "feat_tta",
+   "rm"
+  ],
+  "test_block2d": [
+   "evid",
+   "evid_rm",
+   "feat",
+   "feat_rm",
+   "feat_tta",
+   "rm"
+  ]
+ },
+ "identical": true
+}

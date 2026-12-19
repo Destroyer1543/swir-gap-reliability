@@ -1,0 +1,118 @@
+{
+ "output": "runs/ev3_joint_broad/jointcmp2_test_primary_cal_broad_vs_ev3_broad2.json",
+ "output_sha": "bbb2de3393ec4aed",
+ "script": "scripts/joint_compare2.py",
+ "script_sha": "0843f26f0218",
+ "argv": [
+  "scripts/joint_compare2.py",
+  "--joint",
+  "ev3_joint_broad",
+  "--ev",
+  "ev3_broad2",
+  "--cal",
+  "cal_broad",
+  "test_primary",
+  "test_block2d",
+  "test_broad"
+ ],
+ "started": "2026-11-01 13:30:10",
+ "finished": "2026-11-01 13:46:54",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_broad2/dump_cal_broad.npz",
+   "sha": "75e47eca18d22603",
+   "size": 2618501604,
+   "mtime_ns": 1792627290090257091,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_broad2/dump_test_block2d.npz",
+   "sha": "8926ba19bacaac0c",
+   "size": 2743606144,
+   "mtime_ns": 1792629611145450724,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_broad2/dump_test_broad.npz",
+   "sha": "93c60f7158f0703c",
+   "size": 3350351720,
+   "mtime_ns": 1792628615338501258,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_broad2/dump_test_primary.npz",
+   "sha": "9bcd74107ed7abc3",
+   "size": 1384120620,
+   "mtime_ns": 1792631847681324895,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_joint_broad/dump_cal_broad.npz",
+   "sha": "7259cf3652523269",
+   "size": 543322956,
+   "mtime_ns": 1793519956209623734,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  },
+  {
+   "path": "runs/ev3_joint_broad/dump_test_block2d.npz",
+   "sha": "f733effe03995abd",
+   "size": 569985420,
+   "mtime_ns": 1793520001112357425,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  },
+  {
+   "path": "runs/ev3_joint_broad/dump_test_broad.npz",
+   "sha": "85ee27741a48faa5",
+   "size": 695201884,
+   "mtime_ns": 1793519967293804830,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  },
+  {
+   "path": "runs/ev3_joint_broad/dump_test_primary.npz",
+   "sha": "62a3b83ef59f8837",
+   "size": 288395540,
+   "mtime_ns": 1793519991595201906,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "output": "runs/ev3_broad/confdetail_geo_broad_calcal_broad_abst.json",
+ "output_sha": "ea3a299f09a2069a",
+ "script": "scripts/conformal_detail.py",
+ "script_sha": "12a7ba9cc580",
+ "argv": [
+  "scripts/conformal_detail.py",
+  "ev3_broad",
+  "cal_broad",
+  "geo_broad",
+  "--heads",
+  "const,geom,feat,feat_rm,evid,evid_rm,feat_tta",
+  "--abstain"
+ ],
+ "started": "2026-10-24 01:03:58",
+ "finished": "2026-10-24 01:41:58",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/group_biome.csv",
+   "sha": "faee3dbd3b9adb9d",
+   "size": 118739,
+   "mtime_ns": 1792471105523196711,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_broad/dump_cal_broad.npz",
+   "sha": "d256b9ba2be2cc59",
+   "size": 2618501584,
+   "mtime_ns": 1792664543095008930,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_broad/dump_geo_broad.npz",
+   "sha": "d0dd7f09e47fd36f",
+   "size": 1622650192,
+   "mtime_ns": 1792666939389332063,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

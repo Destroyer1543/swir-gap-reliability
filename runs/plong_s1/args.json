@@ -1,0 +1,14 @@
+{
+ "name": "plong_s1",
+ "iters": 60000,
+ "bs": 32,
+ "lr": 0.0002,
+ "wd": 0.0001,
+ "delta": 0.1,
+ "seed": 1,
+ "eval_every": 4000,
+ "ch": "32,64,128,256",
+ "workers": 8,
+ "train_splits": "fit",
+ "ckpt_every": 1000
+}

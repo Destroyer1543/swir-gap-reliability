@@ -1,0 +1,36 @@
+{
+ "output": "runs/ev3/strata_test_primary.json",
+ "output_sha": "d3c9ba2dc75115b1",
+ "script": "scripts/strata.py",
+ "script_sha": "f090e15dd79d",
+ "argv": [
+  "scripts/strata.py",
+  "--run",
+  "ev3",
+  "--test",
+  "test_primary"
+ ],
+ "started": "2026-10-24 00:31:18",
+ "finished": "2026-10-24 01:08:23",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

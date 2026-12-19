@@ -1,0 +1,38 @@
+{
+ "output": "runs/ev3_aq/tileboot_test_aquaprod.json",
+ "output_sha": "021855f6cf253b91",
+ "script": "scripts/modis_tileboot.py",
+ "script_sha": "e5c01f10bc3f",
+ "argv": [
+  "scripts/modis_tileboot.py",
+  "ev3_aq",
+  "test_aquaprod",
+  "--comp",
+  "feat,feat_tta,tta,evid,evid_rm_nofeat,rm,geom,dis"
+ ],
+ "started": "2026-10-23 22:20:48",
+ "finished": "2026-10-23 22:24:31",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "modis_aqua"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3_aq/dump_test_aquaprod.npz",
+   "sha": "adc73d7b3a754acb",
+   "size": 334289854,
+   "mtime_ns": 1792609084662987205,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

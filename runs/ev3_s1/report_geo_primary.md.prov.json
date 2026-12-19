@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3_s1/report_geo_primary.md",
+ "output_sha": "56e90499cded66e6",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_s1",
+  "--test",
+  "geo_primary",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--ref",
+  "feat"
+ ],
+ "started": "2026-10-24 02:33:20",
+ "finished": "2026-10-24 03:28:03",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_s1/dump_cal_primary.npz",
+   "sha": "7b591d336d84baad",
+   "size": 1156185146,
+   "mtime_ns": 1792656087421430997,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_s1/dump_geo_primary.npz",
+   "sha": "990756dbdca5c7ea",
+   "size": 1392225722,
+   "mtime_ns": 1792659084105162969,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

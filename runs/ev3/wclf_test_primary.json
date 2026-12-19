@@ -1,0 +1,44 @@
+{
+ "run": "ev3",
+ "tag": "test_primary",
+ "args": {
+  "run": "ev3",
+  "tag": "test_primary",
+  "split": "test",
+  "spec": "primary",
+  "reps": 2,
+  "every": 6,
+  "family": null,
+  "width": null,
+  "real_mask": null,
+  "workers": 16,
+  "max_items": 0
+ },
+ "n_entries": 2053891,
+ "n_dump_entries": 11876616,
+ "n_units": 398,
+ "unit": "group",
+ "mae": {
+  "wclf": 0.00806376277334428,
+  "reconstructor": 0.004290674781761034,
+  "local": 0.00791243852738996,
+  "ridge": 0.009227189393050617
+ },
+ "paired": {
+  "wclf_minus_reconstructor": {
+   "est": 0.0037730879915832457,
+   "lo": 0.0034025141353576896,
+   "hi": 0.004157246188424471
+  },
+  "wclf_minus_local": {
+   "est": 0.00015132424595431897,
+   "lo": -5.966940719537375e-05,
+   "hi": 0.0003546704674669848
+  },
+  "wclf_minus_ridge": {
+   "est": -0.001163426619706337,
+   "lo": -0.0014154057341691634,
+   "hi": -0.0009210741302769553
+  }
+ }
+}

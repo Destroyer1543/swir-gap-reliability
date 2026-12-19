@@ -1,0 +1,11 @@
+{
+ "obs_vs_terra_b6": 0.032563469387132664,
+ "obs_vs_terra_b7_all": 0.024180095793984186,
+ "obs_vs_terra_b6_bias": 0.0005626763946598763,
+ "recon_vs_terra_b6_dead": 0.03189832717180252,
+ "recon_bias_dead": 0.00648061977699399,
+ "ratio_recon_to_obs_floor": 0.9795739757510921,
+ "spearman_chip_floor_vs_recon": 0.9281001110068685,
+ "n_chips": 808,
+ "n_groups": 390
+}

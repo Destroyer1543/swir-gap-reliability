@@ -1,0 +1,41 @@
+{
+ "output": "runs/ev3_raw/gbm_dev_primary.joblib",
+ "output_sha": "2feaa4f93f12294a",
+ "script": "scripts/gbm_fit_save.py",
+ "script_sha": "c44a1515961f",
+ "argv": [
+  "scripts/gbm_fit_save.py",
+  "ev3_raw",
+  "dev_primary"
+ ],
+ "started": "2026-11-01 11:06:15",
+ "finished": "2026-11-01 11:06:56",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats.json",
+   "sha": "5b0a2f22f14731f6",
+   "size": 557,
+   "mtime_ns": 1791638032196381279,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_raw/dump_dev_primary.npz",
+   "sha": "595f8e5e8ce95fda",
+   "size": 312900260,
+   "mtime_ns": 1792771662563399680,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  }
+ ]
+}

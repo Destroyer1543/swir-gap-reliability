@@ -1,0 +1,75 @@
+"""Dump a joint mean-variance model on a fixed-width mask family (RESEARCH.md §1.4j J3), same masks as the ev3 width sweep.
+
+eval_joint.py with one extra mask argument (width); kept separate so the stored joint dumps stay current. Entries are written
+in dump order and asserted identical to the ev3 dump of the same tag by joint_compare2.py.
+usage: eval_joint_width.py --name joint_s0 --spec stress --family stripes --width 64 --tag test_stripes_w64
+"""
+import argparse, json, os, sys, time
+import numpy as np
+import torch
+from torch.utils.data import DataLoader
+
+from evirest.data.dataset import ChipStore, MaskedChips, fetch_x
+from evirest.data import gaps
+from evirest.models.reconstructor import build_masks
+from evirest.config import SWIR
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+from train_joint import load_joint  # noqa: E402
+from eval_joint import SEED_BASE, R0, R1  # noqa: E402
+
+
+@torch.no_grad()
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--name", required=True)
+    ap.add_argument("--split", default="test")
+    ap.add_argument("--spec", default="primary")
+    ap.add_argument("--reps", type=int, default=1)
+    ap.add_argument("--family", required=True)
+    ap.add_argument("--width", type=int, required=True)
+    ap.add_argument("--tag", required=True)
+    ap.add_argument("--out", default="ev3_joint")
+    ap.add_argument("--workers", type=int, default=12)
+    a = ap.parse_args()
+    out = os.path.join(ROOT, "runs", a.out)
+    os.makedirs(out, exist_ok=True)
+    dev = torch.device("cuda")
+    model = load_joint(a.name, dev)
+    store = ChipStore([a.split])
+    ds = MaskedChips(store, gaps.SPECS[a.spec], seed_base=SEED_BASE[a.split], reps=a.reps, with_geom=True,
+                     mask_kw=dict(family=a.family, width=a.width))
+    dl = DataLoader(ds, batch_size=32, num_workers=a.workers)
+    rec = {k: [] for k in ("chip", "rep", "band", "r", "c", "x", "xhat", "s_joint")}
+    t0 = time.time()
+    for bi, b in enumerate(dl):
+        x, v, d = fetch_x(b, store, dev), b["v"].to(dev), b["d"].to(dev)
+        M, T = build_masks(v, d, b["vb"].to(dev) if "vb" in b else None)
+        if "dguide" in b:
+            M[:, :M.shape[1] - 2] &= b["dguide"].to(dev)[:, None]
+        with torch.autocast("cuda", dtype=torch.bfloat16):
+            xhat, _, sigma = model(x, M)
+        T = T[:, :, R0:R1, R0:R1]
+        i_, b_, r_, c_ = T.nonzero(as_tuple=True)
+        xs = x[:, SWIR, R0:R1, R0:R1].float()
+        rec["chip"].append(b["idx"].numpy()[i_.cpu().numpy()])
+        rec["rep"].append(b["rep"].numpy()[i_.cpu().numpy()].astype(np.int8))
+        rec["band"].append(b_.cpu().numpy().astype(np.int8))
+        rec["r"].append(r_.cpu().numpy().astype(np.uint8))
+        rec["c"].append(c_.cpu().numpy().astype(np.uint8))
+        rec["x"].append(xs[i_, b_, r_, c_].cpu().numpy())
+        rec["xhat"].append(xhat.float()[:, :, R0:R1, R0:R1][i_, b_, r_, c_].cpu().numpy())
+        rec["s_joint"].append(sigma.float()[:, :, R0:R1, R0:R1][i_, b_, r_, c_].cpu().numpy())
+        if bi % 20 == 0:
+            print(f"batch {bi}/{len(dl)} {time.time() - t0:.0f}s", flush=True)
+    res = {k: np.concatenate(v) for k, v in rec.items()}
+    from evirest.provenance import record
+    ver = record(out, a.tag, __file__, vars(a), [os.path.join(ROOT, "runs", a.name, "best.pt")])
+    meta = dict(args=vars(a), chips=store.df.to_dict("list"), code_version=ver)
+    np.savez(os.path.join(out, f"dump_{a.tag}.npz"), meta=json.dumps(meta), **res)
+    print("wrote", a.tag, len(res["x"]), f"{time.time() - t0:.0f}s")
+
+
+if __name__ == "__main__":
+    main()

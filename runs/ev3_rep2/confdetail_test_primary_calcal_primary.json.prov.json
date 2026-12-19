@@ -1,0 +1,61 @@
+{
+ "output": "runs/ev3_rep2/confdetail_test_primary_calcal_primary.json",
+ "output_sha": "2e0f4007477ca8c0",
+ "script": "scripts/conformal_detail.py",
+ "script_sha": "12a7ba9cc580",
+ "argv": [
+  "scripts/conformal_detail.py",
+  "ev3_rep2",
+  "cal_primary",
+  "test_primary",
+  "--heads",
+  "feat,evid_rm"
+ ],
+ "started": "2026-10-24 00:42:17",
+ "finished": "2026-10-24 00:54:15",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/group_biome.csv",
+   "sha": "faee3dbd3b9adb9d",
+   "size": 118739,
+   "mtime_ns": 1792471105523196711,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_rep2/dump_cal_primary.npz",
+   "sha": "c769c51ccc786bb0",
+   "size": 859093998,
+   "mtime_ns": 1792617926503465575,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_rep2/dump_test_primary.npz",
+   "sha": "a72f6a79d1c2bb0b",
+   "size": 1099080142,
+   "mtime_ns": 1792620512933293994,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

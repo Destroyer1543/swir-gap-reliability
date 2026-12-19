@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3_rep1/report_test_stress.json",
+ "output_sha": "be0efbe2dcaa1cc2",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_rep1",
+  "--test",
+  "test_stress",
+  "--cal",
+  "cal_primary",
+  "--main",
+  "evid_rm",
+  "--ref",
+  "feat"
+ ],
+ "started": "2026-10-24 00:33:37",
+ "finished": "2026-10-24 01:37:50",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_rep1/dump_cal_primary.npz",
+   "sha": "25b94429aae75819",
+   "size": 859093998,
+   "mtime_ns": 1792612722024454683,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_rep1/dump_test_stress.npz",
+   "sha": "0bcdee881a9bf959",
+   "size": 2759830638,
+   "mtime_ns": 1792617192981371462,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

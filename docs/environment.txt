@@ -1,0 +1,12 @@
+Python 3.12.3
+torch 2.5.1+cu121 cuda 12.1
+numpy 2.4.3 scipy 1.17.1 sklearn 1.8.0 pandas 2.3.3
+Linux 96d9a83969d5 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:33:16 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.1 LTS"
+NAME="Ubuntu"
+name, memory.total [MiB], driver_version
+NVIDIA H100 PCIe, 81559 MiB, 580.178.04
+NVIDIA H100 PCIe, 81559 MiB, 580.178.04
+/usr/bin/pdflatex
+/usr/bin/bibtex
+pdfTeX 3.141592653-2.6-1.40.25 (TeX Live 2023/Debian)

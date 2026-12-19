@@ -1,0 +1,78 @@
+{
+ "output": "runs/ev3_mod_b6_raw/refis_test_aquapseudo.json",
+ "output_sha": "5b7a5f2a1df0f930",
+ "script": "scripts/reference_is.py",
+ "script_sha": "15c1bddf9b65",
+ "argv": [
+  "scripts/reference_is.py",
+  "ev3_mod_b6_raw",
+  "cal_aquapseudo",
+  "test_aquapseudo",
+  "--spec",
+  "dev_aquapseudo",
+  "--gbm",
+  "dev_aquapseudo"
+ ],
+ "started": "2026-11-01 11:07:01",
+ "finished": "2026-11-01 11:13:35",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "modis_aqua"
+ },
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats_modis.json",
+   "sha": "cad05ba76dffee86",
+   "size": 447,
+   "mtime_ns": 1792473228096970290,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_mod_b6_raw/dump_cal_aquapseudo.npz",
+   "sha": "6b121d011776d10b",
+   "size": 767892856,
+   "mtime_ns": 1792676501277279217,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_mod_b6_raw/dump_test_aquapseudo.npz",
+   "sha": "e16d90bd77cd9cc0",
+   "size": 1281271196,
+   "mtime_ns": 1792677921683483122,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_mod_b6_raw/gbm_dev_aquapseudo.joblib",
+   "sha": "89a1301f1f5d976d",
+   "size": 1103704,
+   "mtime_ns": 1793511418474765801,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/gbm_fit_save.py",
+   "producer_sha": "c44a1515961f"
+  },
+  {
+   "path": "runs/ev3_mod_b6_raw/raw_spec_dev_aquapseudo.json",
+   "sha": "4cc32c8941ca9ea1",
+   "size": 1145,
+   "mtime_ns": 1792771969691325311,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/fit_raw_spec.py",
+   "producer_sha": "927979a35a30"
+  }
+ ]
+}

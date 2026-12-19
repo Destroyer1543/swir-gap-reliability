@@ -1,0 +1,52 @@
+{
+ "output": "runs/ev3_mod_b6/report_test_aquadead_pseudocal.json",
+ "output_sha": "eef65be8bc251b51",
+ "script": "scripts/analyze.py",
+ "script_sha": "9079219361c0",
+ "argv": [
+  "scripts/analyze.py",
+  "--run",
+  "ev3_mod_b6",
+  "--test",
+  "test_aquadead",
+  "--cal",
+  "cal_aquapseudo",
+  "--main",
+  "evid_rm",
+  "--out",
+  "report_test_aquadead_pseudocal"
+ ],
+ "started": "2026-10-23 23:40:34",
+ "finished": "2026-10-24 01:17:07",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3_mod_b6/dump_cal_aquapseudo.npz",
+   "sha": "90a7bbc6189d0912",
+   "size": 793438638,
+   "mtime_ns": 1792613875552563957,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_mod_b6/dump_test_aquadead.npz",
+   "sha": "3571449eac9843ea",
+   "size": 1511766722,
+   "mtime_ns": 1792615434443393559,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

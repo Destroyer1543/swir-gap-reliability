@@ -1,0 +1,147 @@
+{
+ "output": "runs/ev3_raw/refis_test_stress.json",
+ "output_sha": "ffe15eaa5d4e9e46",
+ "script": "scripts/reference_is.py",
+ "script_sha": "15c1bddf9b65",
+ "argv": [
+  "scripts/reference_is.py",
+  "ev3_raw",
+  "cal_primary",
+  "test_primary",
+  "test_stress",
+  "test_block2d",
+  "--spec",
+  "dev_primary",
+  "--gbm",
+  "dev_primary",
+  "--joint",
+  "ev3_joint"
+ ],
+ "started": "2026-11-01 11:07:01",
+ "finished": "2026-11-01 11:40:29",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats.json",
+   "sha": "5b0a2f22f14731f6",
+   "size": 557,
+   "mtime_ns": 1791638032196381279,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_joint/dump_cal_primary.npz",
+   "sha": "cd46d1ffc6fec3f0",
+   "size": 225407992,
+   "mtime_ns": 1792983643713785694,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  },
+  {
+   "path": "runs/ev3_joint/dump_test_block2d.npz",
+   "sha": "0eec67522709ace2",
+   "size": 569985384,
+   "mtime_ns": 1792986570771771085,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  },
+  {
+   "path": "runs/ev3_joint/dump_test_primary.npz",
+   "sha": "770108b312d9df3f",
+   "size": 288395504,
+   "mtime_ns": 1792983865393257086,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  },
+  {
+   "path": "runs/ev3_joint/dump_test_stress.npz",
+   "sha": "1cc8fb0a7911d1d2",
+   "size": 722034456,
+   "mtime_ns": 1792984504623301214,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_joint.py",
+   "producer_sha": "d64a4ed08a0f"
+  },
+  {
+   "path": "runs/ev3_raw/dump_cal_primary.npz",
+   "sha": "40bd3d4b1c23458e",
+   "size": 1156185156,
+   "mtime_ns": 1792690146775391963,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_block2d.npz",
+   "sha": "67789942cdc414ac",
+   "size": 2932482960,
+   "mtime_ns": 1792695343008519813,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_primary.npz",
+   "sha": "cf2c2f8d14d2d988",
+   "size": 1479134084,
+   "mtime_ns": 1792691826686335171,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_stress.npz",
+   "sha": "2115ca54671d68d5",
+   "size": 3718069956,
+   "mtime_ns": 1792693637279055938,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/gbm_dev_primary.joblib",
+   "sha": "2feaa4f93f12294a",
+   "size": 1143464,
+   "mtime_ns": 1793511416313730217,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/gbm_fit_save.py",
+   "producer_sha": "c44a1515961f"
+  },
+  {
+   "path": "runs/ev3_raw/raw_spec_dev_primary.json",
+   "sha": "fec4243b98683451",
+   "size": 1980,
+   "mtime_ns": 1792771969472321800,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/fit_raw_spec.py",
+   "producer_sha": "927979a35a30"
+  }
+ ]
+}

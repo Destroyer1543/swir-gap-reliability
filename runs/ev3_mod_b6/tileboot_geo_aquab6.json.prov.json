@@ -1,0 +1,60 @@
+{
+ "output": "runs/ev3_mod_b6/tileboot_geo_aquab6.json",
+ "output_sha": "9ea011763c237203",
+ "script": "scripts/modis_tileboot.py",
+ "script_sha": "e5c01f10bc3f",
+ "argv": [
+  "scripts/modis_tileboot.py",
+  "ev3_mod_b6",
+  "geo_aquab6",
+  "--comp",
+  "feat,feat_tta,tta,evid,evid_rm_nofeat,rm,geom,dis",
+  "--raw",
+  "--raw_spec",
+  "ev3_mod_b6_raw/raw_spec_dev_aquapseudo.json",
+  "--raw_scores",
+  "raw_var,raw_dis"
+ ],
+ "started": "2026-10-23 23:43:14",
+ "finished": "2026-10-23 23:44:59",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_SENSOR": "modis"
+ },
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats_modis.json",
+   "sha": "cad05ba76dffee86",
+   "size": 447,
+   "mtime_ns": 1792473228096970290,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_mod_b6/dump_geo_aquab6.npz",
+   "sha": "53344abc9ed2b17f",
+   "size": 900765450,
+   "mtime_ns": 1792616543360664307,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_mod_b6_raw/raw_spec_dev_aquapseudo.json",
+   "sha": "4cc32c8941ca9ea1",
+   "size": 1145,
+   "mtime_ns": 1792771969691325311,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/fit_raw_spec.py",
+   "producer_sha": "927979a35a30"
+  }
+ ]
+}

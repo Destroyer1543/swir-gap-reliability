@@ -1,0 +1,64 @@
+{
+ "output": "runs/ev3/width_profile.json",
+ "output_sha": "efe45abcdee26362",
+ "script": "scripts/width_profile.py",
+ "script_sha": "6ae7782c380a",
+ "argv": [
+  "scripts/width_profile.py"
+ ],
+ "started": "2026-10-24 05:14:22",
+ "finished": "2026-10-24 05:15:06",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_MAIN_RUN": "ev3"
+ },
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_test_primary.npz",
+   "sha": "387c756a51b8689d",
+   "size": 2096721866,
+   "mtime_ns": 1792605963120640675,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_test_stress.npz",
+   "sha": "6cf79b5829529b56",
+   "size": 5275208974,
+   "mtime_ns": 1792608570195853122,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/report_test_primary.json",
+   "sha": "2460e3d1c5492a78",
+   "size": 43207,
+   "mtime_ns": 1792784548830812248,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/analyze.py",
+   "producer_sha": "9079219361c0"
+  },
+  {
+   "path": "runs/ev3/report_test_stress.json",
+   "sha": "a5b8eef6b9bcc701",
+   "size": 43031,
+   "mtime_ns": 1792799049432639188,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/analyze.py",
+   "producer_sha": "9079219361c0"
+  }
+ ]
+}

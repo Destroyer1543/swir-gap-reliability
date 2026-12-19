@@ -1,0 +1,132 @@
+{
+ "output": "runs/ev3/timing_all_r1.json",
+ "output_sha": "f59875076acddcae",
+ "script": "scripts/timing_all.py",
+ "script_sha": "d5e5b4a4cd62",
+ "argv": [
+  "scripts/timing_all.py",
+  "--heads",
+  "fh3_main,fh3_rm",
+  "--tag",
+  "r1"
+ ],
+ "started": "2026-11-01 11:21:45",
+ "finished": "2026-11-01 11:22:40",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {
+  "EVIREST_MAIN_RUN": "ev3"
+ },
+ "inputs": [
+  {
+   "path": "data/manifest/band_stats.json",
+   "sha": "5b0a2f22f14731f6",
+   "size": 557,
+   "mtime_ns": 1791638032196381279,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_test_p_S.npy",
+   "sha": "a5a4a060d08fff64",
+   "size": 278986880,
+   "mtime_ns": 1791638085354326688,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_test_p_V.npy",
+   "sha": "afb51fe4eebbf2f0",
+   "size": 278986880,
+   "mtime_ns": 1791638085103322224,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_test_p_X.npy",
+   "sha": null,
+   "size": 10043523200,
+   "mtime_ns": 1791638084163305506,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/cache_test_p_df.csv",
+   "sha": "de4817db96886f78",
+   "size": 727692,
+   "mtime_ns": 1791638085861335706,
+   "changed_during_run": false
+  },
+  {
+   "path": "data/manifest/chips.csv",
+   "sha": "221e609324b1ab6e",
+   "size": 4502785,
+   "mtime_ns": 1791637911608236662,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_raw/dump_test_primary.npz",
+   "sha": "cf2c2f8d14d2d988",
+   "size": 1479134084,
+   "mtime_ns": 1792691826686335171,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "28bc20f97920"
+  },
+  {
+   "path": "runs/ev3_raw/gbm_dev_primary.joblib",
+   "sha": "2feaa4f93f12294a",
+   "size": 1143464,
+   "mtime_ns": 1793511416313730217,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/gbm_fit_save.py",
+   "producer_sha": "c44a1515961f"
+  },
+  {
+   "path": "runs/fh3_main/head_evid.pt",
+   "sha": "8dee12eaf0cc8513",
+   "size": 469329,
+   "mtime_ns": 1792597855815313516,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/fh3_main/head_feat.pt",
+   "sha": "e8f56d22d250dd40",
+   "size": 462033,
+   "mtime_ns": 1792597855813313485,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/fh3_rm/head_evid_rm.pt",
+   "sha": "09222055873771be",
+   "size": 472068,
+   "mtime_ns": 1792597584875097846,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/fh3_rm/head_feat_rm.pt",
+   "sha": "e4449ae616decba3",
+   "size": 464644,
+   "mtime_ns": 1792597584874097830,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/joint_s0/best.pt",
+   "sha": "99c01cbcff20a368",
+   "size": 39418860,
+   "mtime_ns": 1792983537009118078,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/plong_s0/best.pt",
+   "sha": "1640cefebd9a99f7",
+   "size": 39417132,
+   "mtime_ns": 1791993122001322554,
+   "changed_during_run": false
+  }
+ ]
+}

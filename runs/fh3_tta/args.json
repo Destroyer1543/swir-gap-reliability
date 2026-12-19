@@ -1,0 +1,17 @@
+{
+ "name": "fh3_tta",
+ "point": "plong_s0",
+ "ens": "",
+ "variants": "tta,feat_tta",
+ "iters": 4000,
+ "bs": 32,
+ "lr": 0.001,
+ "rank": 5,
+ "eval_every": 1000,
+ "seed": 0,
+ "workers": 6,
+ "evid_mode": "local",
+ "spec": "primary",
+ "real_mix": false,
+ "real_mask": null
+}

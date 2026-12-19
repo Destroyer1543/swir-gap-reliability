@@ -1,0 +1,47 @@
+{
+ "output": "runs/ev3/covdraws_test_block2d_calcal_primary.json",
+ "output_sha": "2ccb9f854eb4d961",
+ "script": "scripts/covdraws.py",
+ "script_sha": "757313a2729a",
+ "argv": [
+  "scripts/covdraws.py",
+  "ev3",
+  "cal_primary",
+  "test_block2d",
+  "const,geom,feat,feat_rm,evid,evid_rm,feat_tta,feat_wide,rm,geom_tex,evid_rm_nofeat",
+  "50"
+ ],
+ "started": "2026-10-23 23:55:35",
+ "finished": "2026-10-24 00:18:00",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "runs/ev3/dump_cal_primary.npz",
+   "sha": "d83265aaf19d7bc0",
+   "size": 1638958414,
+   "mtime_ns": 1792604077490820952,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3/dump_test_block2d.npz",
+   "sha": "c623a703c0893dfe",
+   "size": 4160182270,
+   "mtime_ns": 1792610446737738161,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}

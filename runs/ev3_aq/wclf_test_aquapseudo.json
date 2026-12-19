@@ -1,0 +1,44 @@
+{
+ "run": "ev3_aq",
+ "tag": "test_aquapseudo",
+ "args": {
+  "run": "ev3_aq",
+  "tag": "test_aquapseudo",
+  "split": "test",
+  "spec": "primary",
+  "reps": 2,
+  "every": 1,
+  "family": null,
+  "width": null,
+  "real_mask": "pseudo",
+  "workers": 16,
+  "max_items": 0
+ },
+ "n_entries": 10656032,
+ "n_dump_entries": 10656032,
+ "n_units": 23,
+ "unit": "tile",
+ "mae": {
+  "wclf": 0.003445612873814743,
+  "reconstructor": 0.003349346706357652,
+  "local": 0.0038782081183295664,
+  "ridge": 0.005761856304056496
+ },
+ "paired": {
+  "wclf_minus_reconstructor": {
+   "est": 9.626616745709096e-05,
+   "lo": -7.069413229455172e-05,
+   "hi": 0.0002633717698612164
+  },
+  "wclf_minus_local": {
+   "est": -0.00043259524451482335,
+   "lo": -0.000518057673827882,
+   "hi": -0.0003541666408027874
+  },
+  "wclf_minus_ridge": {
+   "est": -0.002316243430241753,
+   "lo": -0.002689697116765746,
+   "hi": -0.002035137916083743
+  }
+ }
+}

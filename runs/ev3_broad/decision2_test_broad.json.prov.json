@@ -1,0 +1,54 @@
+{
+ "output": "runs/ev3_broad/decision2_test_broad.json",
+ "output_sha": "04dad829ee3c1afd",
+ "script": "scripts/decision2.py",
+ "script_sha": "341dd18324cd",
+ "argv": [
+  "scripts/decision2.py",
+  "ev3_broad",
+  "test_broad",
+  "cal_broad",
+  "--heads",
+  "const,geom,feat,feat_tta,evid_rm"
+ ],
+ "started": "2026-10-24 01:03:58",
+ "finished": "2026-10-24 02:17:25",
+ "status": "ok",
+ "compute_version": "6e543dab1215",
+ "analysis_version": "ff69543bf7f2",
+ "analysis_files": {
+  "evirest/evaluation/__init__.py": "e3b0c44298fc",
+  "evirest/evaluation/metrics.py": "620f3a9afb03",
+  "evirest/provenance.py": "db90e1cdb953"
+ },
+ "env": {},
+ "inputs": [
+  {
+   "path": "data/manifest/groups.csv",
+   "sha": "79775cd1beb5efcf",
+   "size": 229862,
+   "mtime_ns": 1791634110536725268,
+   "changed_during_run": false
+  },
+  {
+   "path": "runs/ev3_broad/dump_cal_broad.npz",
+   "sha": "d256b9ba2be2cc59",
+   "size": 2618501584,
+   "mtime_ns": 1792664543095008930,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  },
+  {
+   "path": "runs/ev3_broad/dump_test_broad.npz",
+   "sha": "9b66c550416bdb50",
+   "size": 3350351700,
+   "mtime_ns": 1792665780334930622,
+   "changed_during_run": false,
+   "code_version": "6e543dab1215",
+   "producer": "scripts/eval_dump.py",
+   "producer_sha": "503fe5d18bcc"
+  }
+ ]
+}
